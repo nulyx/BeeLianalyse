@@ -14,6 +14,15 @@ Yapılacak işler, önem sırasıyla. Biten iş buradan silinir ve [`DEVLOG.md`]
 
 ## Analiz
 
+- [ ] **H3 (yeni hipotez): Gıda bitkileri birbirine daha benzer arılara dayanıyor.** H2 kaç arı
+      kaldığına bakıyor, bu arıların ne kadar farklı olduğuna bakmıyor. Ana test sonuçlara bakılmadan,
+      28 Aralık 2026'da belirlendi:
+  - Ölçü: arı cinsi çeşitliliği, Shannon H = −Σ pⱼ·ln pⱼ (pⱼ: bitkinin arı türlerinden j cinsinde
+    olanların payı).
+  - Ana test: H ~ gıda + log(bağlantı) + log(kayıt), familyaya göre kümelenmiş standart hata. Ana ağ,
+    gıda ve diğer bitkiler (belirsizler hariç), en az 2 arı türü olanlar.
+  - Karar: gıda katsayısı negatif ve iki yönlü p < 0,05 ise desteklenir.
+  - Öbür varyantlar ve ölçüler yalnızca sağlamlık kontrolüdür.
 - [ ] Tozlayıcıya bağımlı gıda bitkilerini ayrı incele (Klein ve ark. 2007 bağımlılık sınıfları).
 - [ ] Familya yerine filogenetik ağaçla akrabalık kontrolü yap (ör. V.PhyloMaker).
 - [ ] Bölgesel farkları incele: Kuzey Amerika ve Avrupa'da H1 farkı neden görünmüyor?
