@@ -4,6 +4,11 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Duyarlılık analizlerindeki yuvarlama düzeltildi
+- `bitkiler/ana.csv` okunurken sayıların son basamağı yuvarlanıyor, eşit değerler ayrılıyor ve sıra
+  testleri ana tablodan biraz farklı çıkıyordu (p farkı en çok 0,004). Dosya artık tam hassasiyetle
+  okunuyor; tablolar depodakilerle birebir aynı.
+
 ### Logo eklendi
 - `docs/gorsel/logo.svg`: petek içinde bir arı ve bağlandığı bitkiler. README başlığındaki emojinin
   yerini aldı.
@@ -20,8 +25,8 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 - `tables/` ve `figures/` yerine her konunun kendi klasörü var; tablo ve grafik yan yana duruyor.
   Dosya adı artık yalnızca varyant adı (`tables/bitkiler_ana.csv` → `bitkiler/ana.csv`).
 - Düzen `paths.ResultPaths` içinde tanımlı; belgelerdeki bağlantılar yeni yollara geçirildi.
-- Ana komut aynı içeriği üretiyor. Duyarlılık tabloları yeniden üretilmedi: bu ortamda eski kod da
-  ham H2 testlerinde ufak farklar veriyor (paket sürümleri), hiçbir p değeri 0,05'i geçmiyor.
+- Ana komut aynı içeriği üretiyor. Duyarlılık tabloları o sırada yeniden üretilmedi, çünkü ham H2
+  testlerinde ufak farklar çıkıyordu; nedeni sonradan bulundu (yukarıda).
 
 ### Arı türleri arası ilişki grafiği eklendi
 - `analysis/bee_overlap.py` ve `reporting/bee_network.py` eklendi. Pipeline artık her varyant için

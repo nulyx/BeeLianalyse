@@ -7,10 +7,17 @@ from concurrent.futures import ProcessPoolExecutor
 import pandas as pd
 
 from beelianalyse.analysis.hypotheses import h1_tests, h2_tests
+from beelianalyse.paths import ResultPaths
 
 SCENARIOS = ("random", "generalist_first", "specialist_first")
 
 Job = tuple[dict, pd.DataFrame, str, int]  # (satır etiketi, bitkiler, gıda sütunu, permütasyon)
+
+
+def read_plants() -> pd.DataFrame:
+    """Ana ağın bitki tablosu. Varsayılan okuyucu son basamağı yuvarlayabilir; bu, eşit değerleri
+    ayırıp sıra testlerini değiştirir. round_trip yazılan sayıyı aynen geri okur."""
+    return pd.read_csv(ResultPaths().plants / "ana.csv", float_precision="round_trip")
 
 
 def _one(job: Job) -> tuple[dict, list[dict]]:

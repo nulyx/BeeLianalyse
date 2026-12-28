@@ -14,7 +14,7 @@ import pandas as pd
 
 from beelianalyse.analysis.label_variants import LABELS, label_variants
 from beelianalyse.paths import FOOD_AUDIT_CSV, FOOD_KIND_CSV, RESULTS_DIR, ResultPaths
-from beelianalyse.pipeline.repeat_tests import repeat_tests
+from beelianalyse.pipeline.repeat_tests import read_plants, repeat_tests
 
 
 def run(plants: pd.DataFrame, audit: pd.DataFrame, kind: pd.DataFrame,
@@ -30,7 +30,7 @@ def main() -> None:
     ap.add_argument("--n-perm", type=int, default=2000)
     ap.add_argument("--out", type=Path, default=RESULTS_DIR)
     a = ap.parse_args()
-    plants = pd.read_csv(ResultPaths().plants / "ana.csv")
+    plants = read_plants()
     h1, h2 = run(plants, pd.read_csv(FOOD_AUDIT_CSV), pd.read_csv(FOOD_KIND_CSV), a.n_perm)
     out = ResultPaths(a.out)
     out.make_dirs()

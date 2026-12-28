@@ -23,7 +23,7 @@ from beelianalyse.data.load import load_interactions
 from beelianalyse.network.build import edges, plant_table, records
 from beelianalyse.network.labels import food_labels
 from beelianalyse.paths import RESULTS_DIR, ResultPaths
-from beelianalyse.pipeline.repeat_tests import repeat_tests
+from beelianalyse.pipeline.repeat_tests import read_plants, repeat_tests
 from beelianalyse.pipeline.variants import VARIANTS
 
 
@@ -49,7 +49,7 @@ def main() -> None:
     a = ap.parse_args()
     d, food = load_interactions(), build_food_class()
     labels, spec = food_labels(food), replace(VARIANTS[0][0], drop_copies=False)
-    main_table = pd.read_csv(ResultPaths().plants / "ana.csv").set_index("plant")
+    main_table = read_plants().set_index("plant")
     robust = main_table.filter(regex="^(robust|retained)")
 
     counts, jobs = [], []
