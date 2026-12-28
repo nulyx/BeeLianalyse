@@ -17,9 +17,11 @@ src/beelianalyse/
 │   ├── simulate.py       arı kaybı senaryoları
 │   ├── stats.py          istatistiksel testler
 │   ├── hypotheses.py     H1 ve H2 sonuç satırları
-│   └── label_variants.py gıda etiketinin farklı tanımları
+│   ├── label_variants.py gıda etiketinin farklı tanımları
+│   └── bee_overlap.py    arı türlerinin ortak bitkileri
 ├── reporting/
-│   └── plots.py          grafikler
+│   ├── plots.py          bağlantı ve simülasyon grafikleri
+│   └── bee_network.py    arı türleri ağı grafiği
 └── pipeline/
     ├── variants.py       çalıştırılan varyantlar
     ├── run.py            tüm analizin akışı
@@ -39,5 +41,5 @@ solundakileri kullanır; ortak bir şey gerekiyorsa sola taşınır.
 
 - Yeni varyant: `pipeline/variants.py`
 - Yeni test ya da ölçüt: `analysis/`
-- Yeni grafik: `reporting/plots.py`
+- Yeni grafik: `reporting/` altında, konusuna göre ayrı bir dosya
 - Yeni veri kaynağı: `data/` altında ayrı bir dosya

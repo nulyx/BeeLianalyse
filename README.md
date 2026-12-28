@@ -162,6 +162,20 @@ oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 
 ---
 
+## 🕸️ Arı türleri arasındaki ilişkiler
+
+![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/figures/ari_iliskileri_ana.png)
+
+<sub>Her daire bir arı türü. **Daire ne kadar büyükse** türün o kadar çok kaydı var; **çizgi ne kadar
+kalınsa** iki türün o kadar çok ortak bitkisi var. En çok kaydı olan 30 tür gösteriliyor.</sub>
+
+En çok ortak bitki bal arısı ile *Bombus terrestris* arasında (709). Oranca en benzer çift ise
+*Bombus lapidarius* ile *Bombus lucorum*: bitkilerinin %52'si ortak.
+📄 [Tam rapor](docs/raporlar/08-ari-iliskileri.md) ·
+📊 [Tablo](results/tables/ari_iliskileri_ana.csv)
+
+---
+
 ## 🔍 Sağlamlık kontrolleri
 
 | | Kontrol | Ne bulundu? | Rapor |
@@ -174,15 +188,15 @@ oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 <details>
 <summary><b>🖼️ Diğer varyantların grafikleri</b></summary>
 
-| Varyant | Bağlantı | Simülasyon |
-|---|:-:|:-:|
-| Bal arısı hariç | [📈](results/figures/baglanti_apis_haric.png) | [📉](results/figures/simulasyon_apis_haric.png) |
-| Geniş etkileşim | [📈](results/figures/baglanti_genis_etkilesim.png) | [📉](results/figures/simulasyon_genis_etkilesim.png) |
-| Geniş etkileşim, bal arısı hariç | [📈](results/figures/baglanti_genis_etkilesim_apis_haric.png) | [📉](results/figures/simulasyon_genis_etkilesim_apis_haric.png) |
-| En az 5 kayıt | [📈](results/figures/baglanti_en_az_5_kayit.png) | [📉](results/figures/simulasyon_en_az_5_kayit.png) |
-| Reji Chacko dahil | [📈](results/figures/baglanti_reji_chacko_dahil.png) | [📉](results/figures/simulasyon_reji_chacko_dahil.png) |
-| Kuzey Amerika (ek) | [📈](results/figures/baglanti_kuzey_amerika.png) | [📉](results/figures/simulasyon_kuzey_amerika.png) |
-| Avrupa (ek) | [📈](results/figures/baglanti_avrupa.png) | [📉](results/figures/simulasyon_avrupa.png) |
+| Varyant | Bağlantı | Simülasyon | Arı ilişkileri |
+|---|:-:|:-:|:-:|
+| Bal arısı hariç | [📈](results/figures/baglanti_apis_haric.png) | [📉](results/figures/simulasyon_apis_haric.png) | [🕸️](results/figures/ari_iliskileri_apis_haric.png) |
+| Geniş etkileşim | [📈](results/figures/baglanti_genis_etkilesim.png) | [📉](results/figures/simulasyon_genis_etkilesim.png) | [🕸️](results/figures/ari_iliskileri_genis_etkilesim.png) |
+| Geniş etkileşim, bal arısı hariç | [📈](results/figures/baglanti_genis_etkilesim_apis_haric.png) | [📉](results/figures/simulasyon_genis_etkilesim_apis_haric.png) | [🕸️](results/figures/ari_iliskileri_genis_etkilesim_apis_haric.png) |
+| En az 5 kayıt | [📈](results/figures/baglanti_en_az_5_kayit.png) | [📉](results/figures/simulasyon_en_az_5_kayit.png) | [🕸️](results/figures/ari_iliskileri_en_az_5_kayit.png) |
+| Reji Chacko dahil | [📈](results/figures/baglanti_reji_chacko_dahil.png) | [📉](results/figures/simulasyon_reji_chacko_dahil.png) | [🕸️](results/figures/ari_iliskileri_reji_chacko_dahil.png) |
+| Kuzey Amerika (ek) | [📈](results/figures/baglanti_kuzey_amerika.png) | [📉](results/figures/simulasyon_kuzey_amerika.png) | [🕸️](results/figures/ari_iliskileri_kuzey_amerika.png) |
+| Avrupa (ek) | [📈](results/figures/baglanti_avrupa.png) | [📉](results/figures/simulasyon_avrupa.png) | [🕸️](results/figures/ari_iliskileri_avrupa.png) |
 
 </details>
 

@@ -11,6 +11,8 @@ Proje metnindeki bölümlere karşılık gelen çıktılar (results/ altında):
      figures/simulasyon_<varyant>.png
 7.6  aynı tablolarda varyant sütunu: bal arısı hariç, kaynak/kayıt kontrolleri, bölgesel (ek)
      tables/bitkiler_<varyant>.csv         (bitki bitki tüm ölçütler)
+Ek   tables/ari_iliskileri_<varyant>.csv,
+     figures/ari_iliskileri_<varyant>.png  (arı türlerinin ortak bitkileri)
 """
 
 from __future__ import annotations
@@ -24,6 +26,7 @@ import numpy as np
 import pandas as pd
 
 from beelianalyse.analysis import simulate, stats
+from beelianalyse.analysis.bee_overlap import shared_plants, top_bees
 from beelianalyse.analysis.hypotheses import curve_rows, h1_tests, h2_tests
 from beelianalyse.data import overview
 from beelianalyse.data.foodplants import build_food_class
@@ -33,6 +36,7 @@ from beelianalyse.network.labels import food_labels
 from beelianalyse.network.spec import NetworkSpec
 from beelianalyse.paths import RESULTS_DIR
 from beelianalyse.pipeline.variants import FOOD_DEFS, MAIN_DROP, VARIANTS
+from beelianalyse.reporting.bee_network import plot_bee_network
 from beelianalyse.reporting.plots import plot_degree, plot_simulation
 
 SCENARIO_REPS = {"random": None, "generalist_first": 100, "specialist_first": 100}
@@ -91,6 +95,11 @@ def _variant_job(job):
     plot_degree(p, figures / f"baglanti_{spec.name}.png", f"Bağlantı sayısı: {desc}")
     plot_simulation(sims, figures / f"simulasyon_{spec.name}.png",
                     f"Arı kaybı simülasyonları: {desc}")
+    bees = top_bees(e)
+    pairs = shared_plants(inc, bees)
+    pairs.to_csv(tables / f"ari_iliskileri_{spec.name}.csv", index=False)
+    plot_bee_network(bees, pairs, figures / f"ari_iliskileri_{spec.name}.png",
+                     f"Arı türleri arasındaki ilişkiler: {desc}")
     if spec.name == "ana":
         overview.network_summary(d, p, e, len(inc.bees)).to_csv(
             tables / "veri_ozeti.csv", index=False)

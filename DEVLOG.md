@@ -2,6 +2,14 @@
 
 Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
+## 28 Aralık 2026
+
+### Arı türleri arası ilişki grafiği eklendi
+- `analysis/bee_overlap.py` ve `reporting/bee_network.py` eklendi. Pipeline artık her varyant için
+  `ari_iliskileri_<varyant>` grafiğini ve tablosunu üretiyor: daire alanı kayıt sayısı, çizgi kalınlığı
+  ortak bitki sayısı, en çok kaydı olan 30 tür.
+- Tam çalıştırmada ana komutun ürettiği eski tablo ve grafiklerin hepsi bayt bayt aynı kaldı.
+
 ## 25 Aralık 2026
 
 ### Lisans eklendi
