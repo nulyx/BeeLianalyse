@@ -52,7 +52,7 @@ arasında $M$ kez karıştırılır. $d$ grup ortalamaları farkıdır; H1'de $\
 ```math
 d_{\text{düzeltilmiş}} = d_{\text{gözlenen}} - \bar d_{\text{karıştırma}}
 \qquad
-p = \frac{1 + \#\left\{ |d_m - \bar d| \ge |d_{\text{gözlenen}} - \bar d| \right\}}{M + 1}
+p = \frac{1 + \sum_{m=1}^{M} \left[ |d_m - \bar d| \ge |d_{\text{gözlenen}} - \bar d| \right]}{M + 1}
 ```
 
 **Negatif binom regresyon.** Aynı kayıt sayısında gıda bitkisinin kaç kat fazla arısı var? İkinci modelde
@@ -61,7 +61,7 @@ kaynak sayısı da kontrol edilir ($\beta_3$ terimi).
 ```math
 \log E[k] = \beta_0 + \beta_1 g + \beta_2 \log n \; (+ \, \beta_3 \log s)
 \qquad
-\operatorname{Var}(k) = \mu + \alpha \mu^2
+\mathrm{Var}(k) = \mu + \alpha \mu^2
 \qquad
 \text{oran} = e^{\beta_1}
 ```
