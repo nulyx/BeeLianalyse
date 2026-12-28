@@ -6,6 +6,7 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ### Formül belgesi eklendi
 - `docs/yontem/formuller.md`: projedeki bütün formüller, amaçları ve hangi dosyada oldukları.
+  Önem sırasına dizildi; her birinin altında sade bir açıklama var.
 
 ### Arı cinsleri arası ilişki grafiği eklendi
 - Tür grafiğindeki 30 türün 23'ü *Bombus* olduğu için aynı grafik ve tablo cins düzeyinde de üretiliyor
