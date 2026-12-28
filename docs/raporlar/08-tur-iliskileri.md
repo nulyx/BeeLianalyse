@@ -1,6 +1,7 @@
-# Arı türleri ve cinsleri arasındaki ilişkiler
+# Tür ve cins ilişkileri: arılar ve bitkiler
 
-İki arı türünün ilişkisi, ikisinin de bağlandığı **ortak bitki türü sayısıyla** ölçülür. Bu bölüm
+İki arı türünün ilişkisi, ikisinin de bağlandığı **ortak bitki türü sayısıyla** ölçülür. İki bitkinin
+ilişkisi ise **ortak arı türü sayısıyla** ölçülür. Bu bölüm
 betimleyicidir; H1 ve H2 testlerine girmez.
 
 ![Ana ağda arı türleri arasındaki ilişkiler](../../results/ari_turleri/ana.png)
@@ -10,11 +11,13 @@ betimleyicidir; H1 ve H2 testlerine girmez.
 - Her daire bir arı türüdür. Dairenin **alanı** türün kayıt sayısıyla doğru orantılıdır.
 - Çizgi kalınlığı iki türün ortak bitki sayısıyla doğru orantılıdır; ortak bitkisi olmayan çiftlere
   çizgi çizilmez.
+- Çizgiler çok sıklaşırsa hepsi aynı oranda inceltilir; daireler halkaya sığmazsa hepsi aynı oranda
+  küçülür. Grafik içindeki oranlar değişmez.
 - Okunabilir kalması için en çok kaydı olan 30 tür gösterilir (ana ağda 3.538 arı türü var).
 - Daire büyüklüğü ve çizgi kalınlığı her varyantın kendi en büyük değerine göredir; farklı varyantların
   grafikleri gözle karşılaştırılmaz, tablolara bakılır.
 
-## Ana ağda ne görülüyor?
+## Arı türleri arasında
 
 - **En çok ortak bitki** bal arısı ile *Bombus terrestris* arasında: 709 bitki. Ardından
   *Bombus impatiens* (695) ve *Bombus pascuorum* (564) geliyor.
@@ -24,7 +27,7 @@ betimleyicidir; H1 ve H2 testlerine girmez.
   *B. pascuorum* – *B. lapidarius* (0,51).
 - *Trigona corvina* neredeyse yalnız: hiçbir türle 13'ten fazla ortak bitkisi yok.
 
-## Cinsler arasında
+## Arı cinsleri arasında
 
 ![Ana ağda arı cinsleri arasındaki ilişkiler](../../results/ari_cinsleri/ana.png)
 
@@ -35,6 +38,28 @@ türleri cinslerinde toplar; bir bitki, cinsin kaç türüyle bağlantılı olur
   (Jaccard 0,36).
 - Onları oranca *Lasioglossum* – *Halictus* (0,35) ve *Andrena* – *Lasioglossum* (0,33) izliyor.
 - *Bombus* 106.561 kayıtla ağın en çok gözlenen cinsi; ikinci sıradaki *Apis* 30.701 kayıtta.
+
+## Bitki türleri arasında
+
+![Ana ağda bitki türleri arasındaki ilişkiler](../../results/bitki_turleri/ana.png)
+
+Renk bitkinin kullanımını gösterir: turuncu gıda, gri diğer, mavi belirsiz.
+
+- En çok kaydı olan 30 bitkinin 5'i gıda: karahindiba, elma, ayçiçeği, yaban mersini
+  (*Vaccinium corymbosum*) ve *Camassia quamash*.
+- **En çok ortak arı** karahindiba ile elma arasında: 121 arı türü. İkisi de gıda sayılıyor.
+- **Oranca en benzer çift** *Camassia quamash* – *C. leichtlinii* (Jaccard 0,54): aynı cinsten iki tür.
+- 30 bitkinin ortak arısı olmayan hiçbir çifti yok; ortadaki çiftin 23 ortak arı türü var.
+
+## Bitki cinsleri arasında
+
+![Ana ağda bitki cinsleri arasındaki ilişkiler](../../results/bitki_cinsleri/ana.png)
+
+Turuncu cinslerin ağda en az bir gıda türü var; cinsin öbür türleri gıda olmayabilir. 30 cinsin 13'ü böyle.
+
+- **En çok ortak arı** *Ranunculus* – *Potentilla* (133), *Ranunculus* – *Taraxacum* (131) ve
+  *Centaurea* – *Cirsium* (130) arasında.
+- **Oranca en benzer çift** *Symphyotrichum* – *Rudbeckia* (Jaccard 0,42).
 
 ## Dikkat
 
@@ -47,4 +72,6 @@ türleri cinslerinde toplar; bir bitki, cinsin kaç türüyle bağlantılı olur
   birlikte bulunduğunu ya da rekabet ettiğini göstermez.
 
 Tablolar: [`ari_turleri/ana.csv`](../../results/ari_turleri/ana.csv),
-[`ari_cinsleri/ana.csv`](../../results/ari_cinsleri/ana.csv)
+[`ari_cinsleri/ana.csv`](../../results/ari_cinsleri/ana.csv),
+[`bitki_turleri/ana.csv`](../../results/bitki_turleri/ana.csv),
+[`bitki_cinsleri/ana.csv`](../../results/bitki_cinsleri/ana.csv)

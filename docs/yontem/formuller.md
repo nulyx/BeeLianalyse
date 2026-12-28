@@ -147,9 +147,9 @@ J_{ab} = \frac{\left| P_a \cap P_b \right|}{\left| P_a \cup P_b \right|}
 İki arının ortak bitkilerinin, gittikleri bütün bitkilere oranıdır: 0 hiç ortak yok, 1 bitkileri
 tamamen aynı. $P_a$, $a$ arısının (tür ya da cins) bitkileridir. Üstteki sayı, yani ortak bitki sayısı,
 arı grafiklerindeki çizgi kalınlığıdır. Oran, çok bitkiye giden arıların herkesle ortak görünmesini
-büyük ölçüde dengeler.
+büyük ölçüde dengeler. Bitki grafiklerinde aynı hesap ortak arı türleriyle yapılır.
 
-<sub>Kod: `analysis/bee_overlap.py`</sub>
+<sub>Kod: `analysis/overlap.py`</sub>
 
 ## Ek kontroller
 

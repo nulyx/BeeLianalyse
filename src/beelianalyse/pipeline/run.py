@@ -13,6 +13,8 @@ Proje metnindeki bölümlere karşılık gelen çıktılar (results/ altında):
      bitkiler/<varyant>.csv                 (bitki bitki tüm ölçütler)
 Ek   ari_turleri/<varyant>.csv ve .png      (arı türlerinin ortak bitkileri)
      ari_cinsleri/<varyant>.csv ve .png     (arı cinslerinin ortak bitkileri)
+     bitki_turleri/<varyant>.csv ve .png    (bitki türlerinin ortak arıları)
+     bitki_cinsleri/<varyant>.csv ve .png   (bitki cinslerinin ortak arıları)
 
 Klasör düzeni paths.ResultPaths içinde tanımlıdır.
 """
@@ -28,7 +30,6 @@ import numpy as np
 import pandas as pd
 
 from beelianalyse.analysis import simulate, stats
-from beelianalyse.analysis.bee_overlap import genus_edges, shared_plants, top_bees
 from beelianalyse.analysis.hypotheses import curve_rows, h1_tests, h2_tests
 from beelianalyse.data import overview
 from beelianalyse.data.foodplants import build_food_class
@@ -37,8 +38,8 @@ from beelianalyse.network.build import Incidence, edges, plant_table, records
 from beelianalyse.network.labels import food_labels
 from beelianalyse.network.spec import NetworkSpec
 from beelianalyse.paths import RESULTS_DIR, ResultPaths
+from beelianalyse.pipeline.networks import write_networks
 from beelianalyse.pipeline.variants import FOOD_DEFS, MAIN_DROP, VARIANTS
-from beelianalyse.reporting.bee_network import plot_bee_network
 from beelianalyse.reporting.plots import plot_degree, plot_simulation
 
 SCENARIO_REPS = {"random": None, "generalist_first": 100, "specialist_first": 100}
@@ -75,13 +76,6 @@ def run_variant(d, food, labels, spec, n_rand, n_perm):
     return p, e, inc, pd.DataFrame(h1), pd.DataFrame(h2), pd.DataFrame(curves), sims
 
 
-def write_bee_network(e, inc, stem: Path, unit: str, title: str):
-    bees = top_bees(e)
-    pairs = shared_plants(inc, bees)
-    pairs.to_csv(stem.with_suffix(".csv"), index=False)
-    plot_bee_network(bees, pairs, stem.with_suffix(".png"), title, unit)
-
-
 _data: dict = {}  # her işçi süreçte bir kez yüklenen veri
 
 
@@ -103,11 +97,7 @@ def _variant_job(job):
     plot_degree(p, out.h1 / f"{spec.name}.png", f"Bağlantı sayısı: {desc}")
     plot_simulation(sims, out.h2 / f"{spec.name}.png",
                     f"Arı kaybı simülasyonları: {desc}")
-    write_bee_network(e, inc, out.bee_species / spec.name, "tür",
-                      f"Arı türleri arasındaki ilişkiler: {desc}")
-    ge = genus_edges(e)
-    write_bee_network(ge, Incidence(ge, inc.plants), out.bee_genera / spec.name, "cins",
-                      f"Arı cinsleri arasındaki ilişkiler: {desc}")
+    write_networks(e, p, out, spec.name, desc)
     if spec.name == "ana":
         overview.network_summary(d, p, e, len(inc.bees)).to_csv(
             out.data / "veri_ozeti.csv", index=False)

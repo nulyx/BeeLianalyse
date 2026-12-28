@@ -16,7 +16,7 @@
 5. [Sınırlılıklar](raporlar/05-sinirliliklar.md)
 6. [Gıda sınıflandırmasının denetimi](raporlar/06-gida-tanimi.md)
 7. [Tekrarlı kayıtlar](raporlar/07-tekrarli-kayitlar.md)
-8. [Arı türleri ve cinsleri arasındaki ilişkiler](raporlar/08-ari-iliskileri.md)
+8. [Arılar ve bitkiler arasındaki tür ve cins ilişkileri](raporlar/08-tur-iliskileri.md)
 
 Arşiv: [ilk analiz raporu](raporlar/arsiv/ilk-analiz.md) (eski, sayıları güncel değil)
 

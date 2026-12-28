@@ -34,9 +34,11 @@ class ResultPaths:
         self.h2 = root / "h2_dayaniklilik"
         self.bee_species = root / "ari_turleri"
         self.bee_genera = root / "ari_cinsleri"
+        self.plant_species = root / "bitki_turleri"
+        self.plant_genera = root / "bitki_cinsleri"
         self.sensitivity = root / "duyarlilik"
 
     def make_dirs(self) -> None:
         for folder in (self.data, self.plants, self.h1, self.h2, self.bee_species,
-                       self.bee_genera, self.sensitivity):
+                       self.bee_genera, self.plant_species, self.plant_genera, self.sensitivity):
             folder.mkdir(parents=True, exist_ok=True)

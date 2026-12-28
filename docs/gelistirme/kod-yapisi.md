@@ -18,13 +18,14 @@ src/beelianalyse/
 │   ├── stats.py          istatistiksel testler
 │   ├── hypotheses.py     H1 ve H2 sonuç satırları
 │   ├── label_variants.py gıda etiketinin farklı tanımları
-│   └── bee_overlap.py    arı türlerinin ve cinslerinin ortak bitkileri
+│   └── overlap.py        türlerin ve cinslerin ortak bağlantıları
 ├── reporting/
 │   ├── plots.py          bağlantı ve simülasyon grafikleri
-│   └── bee_network.py    arı türleri ve cinsleri ağı grafiği
+│   └── network_plot.py   tür ve cins ağı grafikleri
 └── pipeline/
     ├── variants.py       çalıştırılan varyantlar
     ├── run.py            tüm analizin akışı
+    ├── networks.py       tür ve cins ağlarını yazar
     ├── repeat_tests.py   testleri farklı bitki tablolarıyla yineleyen ortak kod
     ├── label_sensitivity.py      gıda tanımı duyarlılığı
     └── duplicate_sensitivity.py  tekrarlı kayıt duyarlılığı

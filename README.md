@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/gorsel/logo.svg" alt="BeeLianalyse logosu: petek içinde bir arı ve bağlandığı bitkiler" width="180">
+<img src="docs/gorsel/logo.svg" alt="BeeLianalyse logosu: petek içinde bir çiçek ve ona uçan bir arı" width="180">
 
 # BeeLianalyse
 
@@ -164,7 +164,7 @@ oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 
 ---
 
-## 🕸️ Arı türleri ve cinsleri arasındaki ilişkiler
+## 🕸️ Arılar ve bitkiler arasındaki ilişkiler
 
 ![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/ari_turleri/ana.png)
 
@@ -180,8 +180,16 @@ Bu 30 türün 23'ü *Bombus*. Bütün arı çeşitliliğini görmek için aynı 
 
 <sub>Adın yanındaki tür sayısına dikkat: çok türü olan cinsler doğal olarak daha çok bitkiye bağlı.</sub>
 
-📄 [Tam rapor](docs/raporlar/08-ari-iliskileri.md) ·
-📊 [Tür tablosu](results/ari_turleri/ana.csv) · [Cins tablosu](results/ari_cinsleri/ana.csv)
+**Bitkiler** için de aynı grafik: çizgi kalınlığı iki bitkinin ortak arı türü sayısı, turuncu daireler
+gıda bitkileri. En çok ortak arı karahindiba ile elma arasında (121 tür).
+
+![Ana ağda en çok kaydı olan 30 bitki türü ve ortak arıları](results/bitki_turleri/ana.png)
+
+![Ana ağda en çok kaydı olan 30 bitki cinsi ve ortak arıları](results/bitki_cinsleri/ana.png)
+
+📄 [Tam rapor](docs/raporlar/08-tur-iliskileri.md) ·
+📊 [Arı türleri](results/ari_turleri/ana.csv) · [Arı cinsleri](results/ari_cinsleri/ana.csv) ·
+[Bitki türleri](results/bitki_turleri/ana.csv) · [Bitki cinsleri](results/bitki_cinsleri/ana.csv)
 
 ---
 
@@ -197,15 +205,15 @@ Bu 30 türün 23'ü *Bombus*. Bütün arı çeşitliliğini görmek için aynı 
 <details>
 <summary><b>🖼️ Diğer varyantların grafikleri</b></summary>
 
-| Varyant | Bağlantı | Simülasyon | Arı türleri | Arı cinsleri |
-|---|:-:|:-:|:-:|:-:|
-| Bal arısı hariç | [📈](results/h1_baglanti/apis_haric.png) | [📉](results/h2_dayaniklilik/apis_haric.png) | [🕸️](results/ari_turleri/apis_haric.png) | [🕸️](results/ari_cinsleri/apis_haric.png) |
-| Geniş etkileşim | [📈](results/h1_baglanti/genis_etkilesim.png) | [📉](results/h2_dayaniklilik/genis_etkilesim.png) | [🕸️](results/ari_turleri/genis_etkilesim.png) | [🕸️](results/ari_cinsleri/genis_etkilesim.png) |
-| Geniş etkileşim, bal arısı hariç | [📈](results/h1_baglanti/genis_etkilesim_apis_haric.png) | [📉](results/h2_dayaniklilik/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_turleri/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_cinsleri/genis_etkilesim_apis_haric.png) |
-| En az 5 kayıt | [📈](results/h1_baglanti/en_az_5_kayit.png) | [📉](results/h2_dayaniklilik/en_az_5_kayit.png) | [🕸️](results/ari_turleri/en_az_5_kayit.png) | [🕸️](results/ari_cinsleri/en_az_5_kayit.png) |
-| Reji Chacko dahil | [📈](results/h1_baglanti/reji_chacko_dahil.png) | [📉](results/h2_dayaniklilik/reji_chacko_dahil.png) | [🕸️](results/ari_turleri/reji_chacko_dahil.png) | [🕸️](results/ari_cinsleri/reji_chacko_dahil.png) |
-| Kuzey Amerika (ek) | [📈](results/h1_baglanti/kuzey_amerika.png) | [📉](results/h2_dayaniklilik/kuzey_amerika.png) | [🕸️](results/ari_turleri/kuzey_amerika.png) | [🕸️](results/ari_cinsleri/kuzey_amerika.png) |
-| Avrupa (ek) | [📈](results/h1_baglanti/avrupa.png) | [📉](results/h2_dayaniklilik/avrupa.png) | [🕸️](results/ari_turleri/avrupa.png) | [🕸️](results/ari_cinsleri/avrupa.png) |
+| Varyant | Bağlantı | Simülasyon | Arı türleri | Arı cinsleri | Bitki türleri | Bitki cinsleri |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Bal arısı hariç | [📈](results/h1_baglanti/apis_haric.png) | [📉](results/h2_dayaniklilik/apis_haric.png) | [🕸️](results/ari_turleri/apis_haric.png) | [🕸️](results/ari_cinsleri/apis_haric.png) | [🕸️](results/bitki_turleri/apis_haric.png) | [🕸️](results/bitki_cinsleri/apis_haric.png) |
+| Geniş etkileşim | [📈](results/h1_baglanti/genis_etkilesim.png) | [📉](results/h2_dayaniklilik/genis_etkilesim.png) | [🕸️](results/ari_turleri/genis_etkilesim.png) | [🕸️](results/ari_cinsleri/genis_etkilesim.png) | [🕸️](results/bitki_turleri/genis_etkilesim.png) | [🕸️](results/bitki_cinsleri/genis_etkilesim.png) |
+| Geniş etkileşim, bal arısı hariç | [📈](results/h1_baglanti/genis_etkilesim_apis_haric.png) | [📉](results/h2_dayaniklilik/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_turleri/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_cinsleri/genis_etkilesim_apis_haric.png) | [🕸️](results/bitki_turleri/genis_etkilesim_apis_haric.png) | [🕸️](results/bitki_cinsleri/genis_etkilesim_apis_haric.png) |
+| En az 5 kayıt | [📈](results/h1_baglanti/en_az_5_kayit.png) | [📉](results/h2_dayaniklilik/en_az_5_kayit.png) | [🕸️](results/ari_turleri/en_az_5_kayit.png) | [🕸️](results/ari_cinsleri/en_az_5_kayit.png) | [🕸️](results/bitki_turleri/en_az_5_kayit.png) | [🕸️](results/bitki_cinsleri/en_az_5_kayit.png) |
+| Reji Chacko dahil | [📈](results/h1_baglanti/reji_chacko_dahil.png) | [📉](results/h2_dayaniklilik/reji_chacko_dahil.png) | [🕸️](results/ari_turleri/reji_chacko_dahil.png) | [🕸️](results/ari_cinsleri/reji_chacko_dahil.png) | [🕸️](results/bitki_turleri/reji_chacko_dahil.png) | [🕸️](results/bitki_cinsleri/reji_chacko_dahil.png) |
+| Kuzey Amerika (ek) | [📈](results/h1_baglanti/kuzey_amerika.png) | [📉](results/h2_dayaniklilik/kuzey_amerika.png) | [🕸️](results/ari_turleri/kuzey_amerika.png) | [🕸️](results/ari_cinsleri/kuzey_amerika.png) | [🕸️](results/bitki_turleri/kuzey_amerika.png) | [🕸️](results/bitki_cinsleri/kuzey_amerika.png) |
+| Avrupa (ek) | [📈](results/h1_baglanti/avrupa.png) | [📉](results/h2_dayaniklilik/avrupa.png) | [🕸️](results/ari_turleri/avrupa.png) | [🕸️](results/ari_cinsleri/avrupa.png) | [🕸️](results/bitki_turleri/avrupa.png) | [🕸️](results/bitki_cinsleri/avrupa.png) |
 
 </details>
 

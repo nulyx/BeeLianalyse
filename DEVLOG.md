@@ -4,6 +4,15 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Bitki türleri ve cinsleri için ilişki grafikleri eklendi
+- `bitki_turleri/` ve `bitki_cinsleri/`: çizgi ortak arı türü sayısı, daire kayıt sayısı, renk gıda
+  sınıfı. Arı kodu iki yan için ortak hâle getirildi (`analysis/overlap.py`, `pipeline/networks.py`).
+- Sık grafiklerde çizgiler, sığmayan grafiklerde daireler aynı oranda küçülüyor; uzun adlar kesilmiyor.
+  Arı tabloları değişmedi, bazı arı grafiklerinin çizgileri inceldi.
+
+### Logo yenilendi
+- Logo artık hem bitkiyi hem arıyı gösteriyor: petek içinde bir çiçek ve ona uçan bir arı.
+
 ### Formüller sadeleştirildi
 - `formuller.md` 18 formülden 9'a indi. Eşleştirme ve eğri altı alan "ek kontroller" altında bir cümleye
   indi ama kodda ve tablolarda duruyor. Daire yarıçapı ve bal arısı payı belgeden çıktı, kodda duruyor.
