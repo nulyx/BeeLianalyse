@@ -100,7 +100,7 @@ flowchart LR
 
 ## 🌼 H1: Gıda bitkileri daha çok arı türüyle bağlantılı mı?
 
-![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](results/figures/baglanti_ana.png)
+![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](results/h1_baglanti/ana.png)
 
 <sub>**Sol:** Turuncu gıda eğrisi sağda, yani gıda bitkilerinin bağlantı sayısı daha yüksek.
 **Sağ:** Bağlantı sayısı, kayıt sayısıyla (gözlem yoğunluğu) birlikte güçlü biçimde artıyor;
@@ -139,7 +139,7 @@ farkın asıl kaynağı bu.</sub>
 Üç senaryo simüle edildi: 🎲 **rastgele** kayıp (1000 tekrar), 🌐 **önce genelci** arılar ve
 🎯 **önce uzman** arılar (100'er tekrar).
 
-![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](results/figures/simulasyon_ana.png)
+![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](results/h2_dayaniklilik/ana.png)
 
 <sub>**Sütunlar:** kayıp senaryoları. **Satırlar:** en az bir bağlantısı kalan bitki, korunan
 bağlantı oranı, bağlantılarının yarısından fazlasını kaybeden bitki. Bantlar %95 aralık.</sub>
@@ -164,7 +164,7 @@ oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 
 ## 🕸️ Arı türleri arasındaki ilişkiler
 
-![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/figures/ari_iliskileri_ana.png)
+![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/ari_turleri/ana.png)
 
 <sub>Her daire bir arı türü. **Daire ne kadar büyükse** türün o kadar çok kaydı var; **çizgi ne kadar
 kalınsa** iki türün o kadar çok ortak bitkisi var. En çok kaydı olan 30 tür gösteriliyor.</sub>
@@ -172,7 +172,7 @@ kalınsa** iki türün o kadar çok ortak bitkisi var. En çok kaydı olan 30 t�
 En çok ortak bitki bal arısı ile *Bombus terrestris* arasında (709). Oranca en benzer çift ise
 *Bombus lapidarius* ile *Bombus lucorum*: bitkilerinin %52'si ortak.
 📄 [Tam rapor](docs/raporlar/08-ari-iliskileri.md) ·
-📊 [Tablo](results/tables/ari_iliskileri_ana.csv)
+📊 [Tablo](results/ari_turleri/ana.csv)
 
 ---
 
@@ -190,13 +190,13 @@ En çok ortak bitki bal arısı ile *Bombus terrestris* arasında (709). Oranca 
 
 | Varyant | Bağlantı | Simülasyon | Arı ilişkileri |
 |---|:-:|:-:|:-:|
-| Bal arısı hariç | [📈](results/figures/baglanti_apis_haric.png) | [📉](results/figures/simulasyon_apis_haric.png) | [🕸️](results/figures/ari_iliskileri_apis_haric.png) |
-| Geniş etkileşim | [📈](results/figures/baglanti_genis_etkilesim.png) | [📉](results/figures/simulasyon_genis_etkilesim.png) | [🕸️](results/figures/ari_iliskileri_genis_etkilesim.png) |
-| Geniş etkileşim, bal arısı hariç | [📈](results/figures/baglanti_genis_etkilesim_apis_haric.png) | [📉](results/figures/simulasyon_genis_etkilesim_apis_haric.png) | [🕸️](results/figures/ari_iliskileri_genis_etkilesim_apis_haric.png) |
-| En az 5 kayıt | [📈](results/figures/baglanti_en_az_5_kayit.png) | [📉](results/figures/simulasyon_en_az_5_kayit.png) | [🕸️](results/figures/ari_iliskileri_en_az_5_kayit.png) |
-| Reji Chacko dahil | [📈](results/figures/baglanti_reji_chacko_dahil.png) | [📉](results/figures/simulasyon_reji_chacko_dahil.png) | [🕸️](results/figures/ari_iliskileri_reji_chacko_dahil.png) |
-| Kuzey Amerika (ek) | [📈](results/figures/baglanti_kuzey_amerika.png) | [📉](results/figures/simulasyon_kuzey_amerika.png) | [🕸️](results/figures/ari_iliskileri_kuzey_amerika.png) |
-| Avrupa (ek) | [📈](results/figures/baglanti_avrupa.png) | [📉](results/figures/simulasyon_avrupa.png) | [🕸️](results/figures/ari_iliskileri_avrupa.png) |
+| Bal arısı hariç | [📈](results/h1_baglanti/apis_haric.png) | [📉](results/h2_dayaniklilik/apis_haric.png) | [🕸️](results/ari_turleri/apis_haric.png) |
+| Geniş etkileşim | [📈](results/h1_baglanti/genis_etkilesim.png) | [📉](results/h2_dayaniklilik/genis_etkilesim.png) | [🕸️](results/ari_turleri/genis_etkilesim.png) |
+| Geniş etkileşim, bal arısı hariç | [📈](results/h1_baglanti/genis_etkilesim_apis_haric.png) | [📉](results/h2_dayaniklilik/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_turleri/genis_etkilesim_apis_haric.png) |
+| En az 5 kayıt | [📈](results/h1_baglanti/en_az_5_kayit.png) | [📉](results/h2_dayaniklilik/en_az_5_kayit.png) | [🕸️](results/ari_turleri/en_az_5_kayit.png) |
+| Reji Chacko dahil | [📈](results/h1_baglanti/reji_chacko_dahil.png) | [📉](results/h2_dayaniklilik/reji_chacko_dahil.png) | [🕸️](results/ari_turleri/reji_chacko_dahil.png) |
+| Kuzey Amerika (ek) | [📈](results/h1_baglanti/kuzey_amerika.png) | [📉](results/h2_dayaniklilik/kuzey_amerika.png) | [🕸️](results/ari_turleri/kuzey_amerika.png) |
+| Avrupa (ek) | [📈](results/h1_baglanti/avrupa.png) | [📉](results/h2_dayaniklilik/avrupa.png) | [🕸️](results/ari_turleri/avrupa.png) |
 
 </details>
 

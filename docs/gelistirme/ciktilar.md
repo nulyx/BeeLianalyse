@@ -1,19 +1,33 @@
 # Çıktılar (`results/`)
 
+Her konu bir klasördür; o konunun tabloları ve grafikleri yan yana durur. Dosya adı varyantın adıdır
+(`ana.png`, `avrupa.csv`). Düzen `paths.py` içindeki `ResultPaths` sınıfında tanımlıdır.
+
+```text
+results/
+├── veri/              veri temizleme ve ana ağın özeti
+├── bitkiler/          bitki başına bütün ölçütler, varyant başına bir tablo
+├── h1_baglanti/       H1 testleri ve bağlantı grafikleri
+├── h2_dayaniklilik/   H2 testleri, simülasyon eğrileri ve grafikleri
+├── ari_turleri/       arı türlerinin ortak bitkileri
+├── duyarlilik/        gıda tanımı ve tekrarlı kayıt duyarlılığı
+└── run_meta.json      çalıştırma ayarları
+```
+
 | Dosya | İçerik |
 |---|---|
-| [`tables/veri_temizleme.csv`](../../results/tables/veri_temizleme.csv) | Her temizleme adımından sonra kalan kayıt sayısı (7.1) |
-| [`tables/veri_ozeti.csv`](../../results/tables/veri_ozeti.csv) | Ana ağın büyüklüğü: kayıt, bağlantı, arı ve bitki sayıları (7.1) |
-| [`tables/etkilesim_tipleri.csv`](../../results/tables/etkilesim_tipleri.csv) | Etkileşim tiplerine göre kayıt sayısı ve ana analizde olup olmadığı |
-| [`tables/gecersiz_isimler.csv`](../../results/tables/gecersiz_isimler.csv) | Ad biçimine uymadığı için çıkarılan bitki adları |
-| [`tables/kaynak_cins_dolulugu.csv`](../../results/tables/kaynak_cins_dolulugu.csv) | Kaynak başına, arıların bir cinsin bütün türlerine bağlanma oranı; cinsten türlere genişletilmiş kaynakları gösterir |
-| `tables/bitkiler_<varyant>.csv` | Bitki başına tüm ölçütler: bağlantı ve kayıt sayısı, bal arısı payı, gıda sınıfı, seyreltilmiş bağlantı, her senaryoda dayanıklılık ve korunan bağlantı oranı |
-| `figures/baglanti_<varyant>.png` | Sol: bağlantı sayısının birikimli dağılımı; sağ: kayıt sayısı – bağlantı sayısı ilişkisi (7.2) |
-| `figures/simulasyon_<varyant>.png` | 3×3 panel: sütunlar kayıp senaryoları, satırlar ölçütler; bantlar %95 aralık (7.3–7.5) |
-| `figures/ari_iliskileri_<varyant>.png` | En çok kaydı olan 30 arı türü: daire alanı kayıt sayısı, çizgi kalınlığı ortak bitki sayısı ([rapor](../raporlar/08-ari-iliskileri.md)) |
-| `tables/ari_iliskileri_<varyant>.csv` | Bu 30 türün bütün çiftleri: ortak bitki sayısı (`shared_plants`), ortaklık oranı (`jaccard`), iki türün bitki ve kayıt sayıları |
-| [`tables/h1_baglanti.csv`](../../results/tables/h1_baglanti.csv) | H1: her varyant ve gıda tanımı için ham, seyreltilmiş, permütasyon, NB regresyon ve eşleştirilmiş çift sonuçları (7.2) |
-| [`tables/h2_kirilganlik.csv`](../../results/tables/h2_kirilganlik.csv) | H2: her varyant, senaryo ve ölçüt için ham testler, permütasyon ve bağlantı + kayıt kontrollü model (`ayni_baglanti_coef`) (7.3–7.6) |
-| [`tables/h2_egriler.csv`](../../results/tables/h2_egriler.csv) | Simülasyon eğrileri: her çıkarma oranında grup ortalaması ve %95 aralık |
-| [`tables/duyarlilik_gida_h1.csv`](../../results/tables/duyarlilik_gida_h1.csv), [`duyarlilik_gida_h2.csv`](../../results/tables/duyarlilik_gida_h2.csv) | Ana ağda H1 ve H2 testleri, yedi farklı gıda tanımıyla. `python -m beelianalyse.pipeline.label_sensitivity` üretir; ana komuttan sonra ayrıca çalıştırılır |
-| [`tables/duyarlilik_tekrar_kayit.csv`](../../results/tables/duyarlilik_tekrar_kayit.csv), [`duyarlilik_tekrar_h1.csv`](../../results/tables/duyarlilik_tekrar_h1.csv), [`duyarlilik_tekrar_h2.csv`](../../results/tables/duyarlilik_tekrar_h2.csv) | Kopya kayıtlar adım adım çıkarılınca kayıt sayıları ile H1 ve H2 testleri. `python -m beelianalyse.pipeline.duplicate_sensitivity` üretir |
+| [`veri/veri_temizleme.csv`](../../results/veri/veri_temizleme.csv) | Her temizleme adımından sonra kalan kayıt sayısı (7.1) |
+| [`veri/veri_ozeti.csv`](../../results/veri/veri_ozeti.csv) | Ana ağın büyüklüğü: kayıt, bağlantı, arı ve bitki sayıları (7.1) |
+| [`veri/etkilesim_tipleri.csv`](../../results/veri/etkilesim_tipleri.csv) | Etkileşim tiplerine göre kayıt sayısı ve ana analizde olup olmadığı |
+| [`veri/gecersiz_isimler.csv`](../../results/veri/gecersiz_isimler.csv) | Ad biçimine uymadığı için çıkarılan bitki adları |
+| [`veri/kaynak_cins_dolulugu.csv`](../../results/veri/kaynak_cins_dolulugu.csv) | Kaynak başına, arıların bir cinsin bütün türlerine bağlanma oranı; cinsten türlere genişletilmiş kaynakları gösterir |
+| `bitkiler/<varyant>.csv` | Bitki başına tüm ölçütler: bağlantı ve kayıt sayısı, bal arısı payı, gıda sınıfı, seyreltilmiş bağlantı, her senaryoda dayanıklılık ve korunan bağlantı oranı |
+| `h1_baglanti/<varyant>.png` | Sol: bağlantı sayısının birikimli dağılımı; sağ: kayıt sayısı – bağlantı sayısı ilişkisi (7.2) |
+| `h2_dayaniklilik/<varyant>.png` | 3×3 panel: sütunlar kayıp senaryoları, satırlar ölçütler; bantlar %95 aralık (7.3–7.5) |
+| `ari_turleri/<varyant>.png` | En çok kaydı olan 30 arı türü: daire alanı kayıt sayısı, çizgi kalınlığı ortak bitki sayısı ([rapor](../raporlar/08-ari-iliskileri.md)) |
+| `ari_turleri/<varyant>.csv` | Bu 30 türün bütün çiftleri: ortak bitki sayısı (`shared_plants`), ortaklık oranı (`jaccard`), iki türün bitki ve kayıt sayıları |
+| [`h1_baglanti/h1_baglanti.csv`](../../results/h1_baglanti/h1_baglanti.csv) | H1: her varyant ve gıda tanımı için ham, seyreltilmiş, permütasyon, NB regresyon ve eşleştirilmiş çift sonuçları (7.2) |
+| [`h2_dayaniklilik/h2_kirilganlik.csv`](../../results/h2_dayaniklilik/h2_kirilganlik.csv) | H2: her varyant, senaryo ve ölçüt için ham testler, permütasyon ve bağlantı + kayıt kontrollü model (`ayni_baglanti_coef`) (7.3–7.6) |
+| [`h2_dayaniklilik/h2_egriler.csv`](../../results/h2_dayaniklilik/h2_egriler.csv) | Simülasyon eğrileri: her çıkarma oranında grup ortalaması ve %95 aralık |
+| [`duyarlilik/gida_h1.csv`](../../results/duyarlilik/gida_h1.csv), [`gida_h2.csv`](../../results/duyarlilik/gida_h2.csv) | Ana ağda H1 ve H2 testleri, yedi farklı gıda tanımıyla. `python -m beelianalyse.pipeline.label_sensitivity` üretir; ana komuttan sonra ayrıca çalıştırılır |
+| [`duyarlilik/tekrar_kayit.csv`](../../results/duyarlilik/tekrar_kayit.csv), [`tekrar_h1.csv`](../../results/duyarlilik/tekrar_h1.csv), [`tekrar_h2.csv`](../../results/duyarlilik/tekrar_h2.csv) | Kopya kayıtlar adım adım çıkarılınca kayıt sayıları ile H1 ve H2 testleri. `python -m beelianalyse.pipeline.duplicate_sensitivity` üretir |

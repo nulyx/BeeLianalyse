@@ -19,12 +19,12 @@ beklenen arı türü sayısı. Bu yüzden "Ana" ve "En az 5 kayıt" satırların
   Tek bir arı türüyle bağlantılı bitki oranı gıdada %27, diğerlerinde %33 (ana ağ).
 - **Fark büyük ölçüde gözlem yoğunluğundan geliyor.** Gıda bitkilerinin medyan kayıt sayısı
   yaklaşık iki kat (7'ye 4). Bağlantı sayısı kayıt sayısıyla birlikte güçlü biçimde artıyor
-  ([`figures/baglanti_ana.png`](../../results/figures/baglanti_ana.png), sağ panel).
+  ([`h1_baglanti/ana.png`](../../results/h1_baglanti/ana.png), sağ panel).
 - **Eşit gözlem çabasında fark ana ağda anlamlı değil.** Her bitkiden 10 kayıt alındığında fark 0,2
   arı türüne iniyor (p = 0,13). Bal arısı çıkarıldığında ve geniş etkileşimde fark 0,4–0,8 arı
   türü ve anlamlı.
 
-**Kontrollü testler** ([`h1_baglanti.csv`](../../results/tables/h1_baglanti.csv), gıda vs diğer, belirsizler hariç):
+**Kontrollü testler** ([`h1_baglanti.csv`](../../results/h1_baglanti/h1_baglanti.csv), gıda vs diğer, belirsizler hariç):
 
 | Varyant | Permütasyon: düzeltilmiş fark (log bağlantı), p | NB oran oranı [%95 GA], p | NB + kaynak sayısı, p | Eşleştirilmiş çift: n, ort. fark, p |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ beklenen arı türü sayısı. Bu yüzden "Ana" ve "En az 5 kayıt" satırların
 
 ## Grafik
 
-![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](../../results/figures/baglanti_ana.png)
+![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](../../results/h1_baglanti/ana.png)

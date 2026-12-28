@@ -20,3 +20,22 @@ FOOD_AUDIT_CSV = AUDIT_DIR / "gida_denetimi.csv"
 FOOD_KIND_CSV = AUDIT_DIR / "gida_urun_turu.csv"
 
 RESULTS_DIR = ROOT / "results"
+
+
+class ResultPaths:
+    """Çıktı klasörünün düzeni: her konu bir klasör, her varyant o klasörde bir dosya."""
+
+    def __init__(self, root: Path = RESULTS_DIR):
+        self.root = root
+        self.meta = root / "run_meta.json"
+        self.data = root / "veri"
+        self.plants = root / "bitkiler"
+        self.h1 = root / "h1_baglanti"
+        self.h2 = root / "h2_dayaniklilik"
+        self.bee_species = root / "ari_turleri"
+        self.sensitivity = root / "duyarlilik"
+
+    def make_dirs(self) -> None:
+        for folder in (self.data, self.plants, self.h1, self.h2, self.bee_species,
+                       self.sensitivity):
+            folder.mkdir(parents=True, exist_ok=True)

@@ -2,7 +2,7 @@
 
 ```text
 src/beelianalyse/
-├── paths.py              dosya ve klasör yolları
+├── paths.py              dosya yolları ve results/ düzeni
 ├── data/                 veri
 │   ├── download.py       Zenodo'dan indirme, md5 doğrulama
 │   ├── load.py           CSV okuma, koordinat denetimi, parquet

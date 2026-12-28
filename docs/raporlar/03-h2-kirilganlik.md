@@ -22,7 +22,7 @@ oranıdır (0–1; yüksek = daha dayanıklı). Ana ağ için ortalamalar:
 
 **Yorum:**
 - **Gıda bitkileri ortalamada bağlantısız kalmaya daha geç ulaşıyor.** Ortalamalar sekiz varyantın ve üç
-  senaryonun hepsinde bu yönde (`figures/simulasyon_*.png`, üst satır); yalnızca Avrupa'da "önce
+  senaryonun hepsinde bu yönde (`h2_dayaniklilik/*.png`, üst satır); yalnızca Avrupa'da "önce
   genelciler" senaryosundaki fark yok denecek kadar küçük (0,229'a 0,225, p = 0,73).
 - **Bu avantaj büyük ölçüde bağlantı sayısının sonucu.** Rastgele kayıpta k arı ortağı olan bir
   bitkinin dayanıklılığı yaklaşık k/(k+1)'dir; korunan bağlantı oranı ise her bitki için 1 − (çıkarılan
@@ -34,7 +34,7 @@ oranıdır (0–1; yüksek = daha dayanıklı). Ana ağ için ortalamalar:
 - **Belirsiz grup** (çoğu az gözlenmiş, GRIN'de olmayan türler) rastgele ve uzman-önce senaryolarında
   en kırılgan grup. Genelci-önce senaryosunda ise bağlantılarını en iyi koruyan grup.
 
-**Bağlantı ve kayıt sayısı kontrollü model** ([`h2_kirilganlik.csv`](../../results/tables/h2_kirilganlik.csv), `ayni_baglanti_coef`):
+**Bağlantı ve kayıt sayısı kontrollü model** ([`h2_kirilganlik.csv`](../../results/h2_dayaniklilik/h2_kirilganlik.csv), `ayni_baglanti_coef`):
 ölçüt ~ gıda + log(bağlantı) + log(kayıt), familyaya göre kümelenmiş standart hata. Katsayı,
 aynı sayıda arı ortağı ve kaydı olan bir gıda bitkisinin diğer bitkiden farkıdır (0–1 ölçeğinde).
 "Önce genelciler" senaryosu:
@@ -65,4 +65,4 @@ tümleyeni (iki sıralama birbirinin tersi, toplamları ≈ 1); bu yüzden ayrı
 
 ## Grafik
 
-![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](../../results/figures/simulasyon_ana.png)
+![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](../../results/h2_dayaniklilik/ana.png)

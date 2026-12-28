@@ -4,7 +4,7 @@
 > 1000 rastgele tekrar, 2000 permütasyon (`run_meta.json`). O gün **ana analiz iki kez değişti:**
 > önce Reji Chacko ve ark. 2024 derlemesi, sonra [kopya kayıtlar](07-tekrarli-kayitlar.md) çıkarıldı. Önceki ana ağ `reji_chacko_dahil`
 > varyantı olarak duruyor. [İlk analiz raporu](arsiv/ilk-analiz.md) daha eski bir çalıştırmaya ait;
-> güncel sayılar bu klasördeki numaralı raporlarda ve `results/tables/` altında.
+> güncel sayılar bu klasördeki numaralı raporlarda ve `results/` altında.
 >
 > Permütasyon p değerleri en küçük 1/2001 ≈ 0,0005 olabilir; tabloda "<0,001" olarak verildi.
 > Çok sayıda test yapıldığından (8 varyant × 2 gıda tanımı × birden çok test) tek tek p < 0,05
@@ -37,7 +37,7 @@ bağlantıların yaklaşık %30'u ampirik olarak belgeli. Veri de bunu gösteriy
 
 - **Ağdaki ağırlığı:** Dahil edildiğinde 109.582 bağlantının 57.645'i (%53) yalnızca bu kaynaktan geliyor.
 - **Cins düzeyinde dolgu:** Bu kaynakta en az 5 türü olan bir cinse bağlı arılar, %60 oranında
-  cinsin bütün türlerine bağlı. iNaturalist'te bu oran %0,1 ([`tables/kaynak_cins_dolulugu.csv`](../../results/tables/kaynak_cins_dolulugu.csv)).
+  cinsin bütün türlerine bağlı. iNaturalist'te bu oran %0,1 ([`veri/kaynak_cins_dolulugu.csv`](../../results/veri/kaynak_cins_dolulugu.csv)).
 - **Örnek:** *Osmia mustelina* bu kaynakta 957 bitkiye, diğer kaynaklarda toplam 3 bitkiye bağlı.
 
 GloBI kayıtlarında türetilmiş ve belgeli bağlantılar ayırt edilemediği için kaynak bütünüyle

@@ -4,9 +4,16 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### `results/` konu klasörlerine ayrıldı
+- `tables/` ve `figures/` yerine her konunun kendi klasörü var; tablo ve grafik yan yana duruyor.
+  Dosya adı artık yalnızca varyant adı (`tables/bitkiler_ana.csv` → `bitkiler/ana.csv`).
+- Düzen `paths.ResultPaths` içinde tanımlı; belgelerdeki bağlantılar yeni yollara geçirildi.
+- Ana komut aynı içeriği üretiyor. Duyarlılık tabloları yeniden üretilmedi: bu ortamda eski kod da
+  ham H2 testlerinde ufak farklar veriyor (paket sürümleri), hiçbir p değeri 0,05'i geçmiyor.
+
 ### Arı türleri arası ilişki grafiği eklendi
 - `analysis/bee_overlap.py` ve `reporting/bee_network.py` eklendi. Pipeline artık her varyant için
-  `ari_iliskileri_<varyant>` grafiğini ve tablosunu üretiyor: daire alanı kayıt sayısı, çizgi kalınlığı
+  `ari_turleri/<varyant>` grafiğini ve tablosunu üretiyor: daire alanı kayıt sayısı, çizgi kalınlığı
   ortak bitki sayısı, en çok kaydı olan 30 tür.
 - Tam çalıştırmada ana komutun ürettiği eski tablo ve grafiklerin hepsi bayt bayt aynı kaldı.
 

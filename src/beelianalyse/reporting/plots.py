@@ -1,4 +1,4 @@
-"""results/figures altındaki grafikler."""
+"""Bağlantı sayısı ve simülasyon grafikleri."""
 
 from __future__ import annotations
 

@@ -27,8 +27,8 @@ gözlemin birden çok kez sayılması bu testleri etkileyebilir. Burada ana ağd
 
 ## Etkisi
 
-Adımlar üst üste uygulandı ([`duyarlilik_tekrar_h1.csv`](../../results/tables/duyarlilik_tekrar_h1.csv),
-[`duyarlilik_tekrar_h2.csv`](../../results/tables/duyarlilik_tekrar_h2.csv)).
+Adımlar üst üste uygulandı ([`tekrar_h1.csv`](../../results/duyarlilik/tekrar_h1.csv),
+[`tekrar_h2.csv`](../../results/duyarlilik/tekrar_h2.csv)).
 
 | H1 testi | Bütün kayıtlar | Kesin kopyalar çıkınca (ana analiz) | Özdeş satırlar da çıkınca |
 |---|---|---|---|

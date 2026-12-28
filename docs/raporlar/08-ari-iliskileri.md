@@ -3,7 +3,7 @@
 İki arı türünün ilişkisi, ikisinin de bağlandığı **ortak bitki türü sayısıyla** ölçülür. Bu bölüm
 betimleyicidir; H1 ve H2 testlerine girmez.
 
-![Ana ağda arı türleri arasındaki ilişkiler](../../results/figures/ari_iliskileri_ana.png)
+![Ana ağda arı türleri arasındaki ilişkiler](../../results/ari_turleri/ana.png)
 
 ## Nasıl okunur?
 
@@ -32,4 +32,4 @@ betimleyicidir; H1 ve H2 testlerine girmez.
 - Farklı kıtalarda yaşayan türler de aynı bitkiyi paylaşabilir; ortak bitki, türlerin aynı yerde
   birlikte bulunduğunu ya da rekabet ettiğini göstermez.
 
-Tablo: [`ari_iliskileri_ana.csv`](../../results/tables/ari_iliskileri_ana.csv)
+Tablo: [`ari_turleri/ana.csv`](../../results/ari_turleri/ana.csv)

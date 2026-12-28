@@ -2,17 +2,18 @@
 
 Proje metnindeki bölümlere karşılık gelen çıktılar (results/ altında):
 
-7.1  tables/veri_temizleme.csv, veri_ozeti.csv, etkilesim_tipleri.csv, gecersiz_isimler.csv,
+7.1  veri/veri_temizleme.csv, veri_ozeti.csv, etkilesim_tipleri.csv, gecersiz_isimler.csv,
      kaynak_cins_dolulugu.csv
-7.2  tables/h1_baglanti.csv                 (H1: bağlantı sayısı karşılaştırmaları)
-     figures/baglanti_<varyant>.png
-7.3- tables/h2_kirilganlik.csv             (H2: bitki düzeyi dayanıklılık testleri)
-7.5  tables/h2_egriler.csv                  (her çıkarma oranında grup ölçütleri ve %95 aralık)
-     figures/simulasyon_<varyant>.png
+7.2  h1_baglanti/h1_baglanti.csv            (H1: bağlantı sayısı karşılaştırmaları)
+     h1_baglanti/<varyant>.png
+7.3- h2_dayaniklilik/h2_kirilganlik.csv     (H2: bitki düzeyi dayanıklılık testleri)
+7.5  h2_dayaniklilik/h2_egriler.csv         (her çıkarma oranında grup ölçütleri ve %95 aralık)
+     h2_dayaniklilik/<varyant>.png
 7.6  aynı tablolarda varyant sütunu: bal arısı hariç, kaynak/kayıt kontrolleri, bölgesel (ek)
-     tables/bitkiler_<varyant>.csv         (bitki bitki tüm ölçütler)
-Ek   tables/ari_iliskileri_<varyant>.csv,
-     figures/ari_iliskileri_<varyant>.png  (arı türlerinin ortak bitkileri)
+     bitkiler/<varyant>.csv                 (bitki bitki tüm ölçütler)
+Ek   ari_turleri/<varyant>.csv ve .png      (arı türlerinin ortak bitkileri)
+
+Klasör düzeni paths.ResultPaths içinde tanımlıdır.
 """
 
 from __future__ import annotations
@@ -34,7 +35,7 @@ from beelianalyse.data.load import BROAD_TYPES, CORE_TYPES, load_interactions
 from beelianalyse.network.build import Incidence, edges, plant_table, records
 from beelianalyse.network.labels import food_labels
 from beelianalyse.network.spec import NetworkSpec
-from beelianalyse.paths import RESULTS_DIR
+from beelianalyse.paths import RESULTS_DIR, ResultPaths
 from beelianalyse.pipeline.variants import FOOD_DEFS, MAIN_DROP, VARIANTS
 from beelianalyse.reporting.bee_network import plot_bee_network
 from beelianalyse.reporting.plots import plot_degree, plot_simulation
@@ -73,6 +74,13 @@ def run_variant(d, food, labels, spec, n_rand, n_perm):
     return p, e, inc, pd.DataFrame(h1), pd.DataFrame(h2), pd.DataFrame(curves), sims
 
 
+def write_bee_network(e, inc, stem: Path, title: str):
+    bees = top_bees(e)
+    pairs = shared_plants(inc, bees)
+    pairs.to_csv(stem.with_suffix(".csv"), index=False)
+    plot_bee_network(bees, pairs, stem.with_suffix(".png"), title)
+
+
 _data: dict = {}  # her işçi süreçte bir kez yüklenen veri
 
 
@@ -90,19 +98,15 @@ def _variant_job(job):
         d, _data["food"], _data["labels"], spec, n_rand, n_perm)
     for t in (h1, h2, cv):
         t.insert(1, "ek_analiz", exploratory)
-    tables, figures = out / "tables", out / "figures"
-    p.to_csv(tables / f"bitkiler_{spec.name}.csv", index=False)
-    plot_degree(p, figures / f"baglanti_{spec.name}.png", f"Bağlantı sayısı: {desc}")
-    plot_simulation(sims, figures / f"simulasyon_{spec.name}.png",
+    p.to_csv(out.plants / f"{spec.name}.csv", index=False)
+    plot_degree(p, out.h1 / f"{spec.name}.png", f"Bağlantı sayısı: {desc}")
+    plot_simulation(sims, out.h2 / f"{spec.name}.png",
                     f"Arı kaybı simülasyonları: {desc}")
-    bees = top_bees(e)
-    pairs = shared_plants(inc, bees)
-    pairs.to_csv(tables / f"ari_iliskileri_{spec.name}.csv", index=False)
-    plot_bee_network(bees, pairs, figures / f"ari_iliskileri_{spec.name}.png",
-                     f"Arı türleri arasındaki ilişkiler: {desc}")
+    write_bee_network(e, inc, out.bee_species / spec.name,
+                      f"Arı türleri arasındaki ilişkiler: {desc}")
     if spec.name == "ana":
         overview.network_summary(d, p, e, len(inc.bees)).to_csv(
-            tables / "veri_ozeti.csv", index=False)
+            out.data / "veri_ozeti.csv", index=False)
     return h1, h2, cv
 
 
@@ -115,20 +119,18 @@ def main(argv=None):
     ap.add_argument("--out", type=Path, default=RESULTS_DIR, help="çıktı klasörü")
     a = ap.parse_args(argv)
 
-    out = a.out
-    tables, figures = out / "tables", out / "figures"
-    tables.mkdir(parents=True, exist_ok=True)
-    figures.mkdir(parents=True, exist_ok=True)
+    out = ResultPaths(a.out)
+    out.make_dirs()
     d = load_interactions()
     food = build_food_class()
 
     # 7.1 Veri setinin genel özellikleri
     overview.cleaning_steps(d, food, drop_databases=MAIN_DROP).to_csv(
-        tables / "veri_temizleme.csv", index=False)
+        out.data / "veri_temizleme.csv", index=False)
     overview.genus_filling(records(d, food, NetworkSpec(drop_copies=False))).to_csv(
-        tables / "kaynak_cins_dolulugu.csv", index=False)
-    overview.interaction_types(d).to_csv(tables / "etkilesim_tipleri.csv", index=False)
-    overview.invalid_names(d).to_csv(tables / "gecersiz_isimler.csv", index=False)
+        out.data / "kaynak_cins_dolulugu.csv", index=False)
+    overview.interaction_types(d).to_csv(out.data / "etkilesim_tipleri.csv", index=False)
+    overview.invalid_names(d).to_csv(out.data / "gecersiz_isimler.csv", index=False)
 
     chosen = [v for v in VARIANTS if not a.variants or v[0].name in a.variants]
     jobs = [(v, a.n_rand, a.n_perm, out) for v in chosen]
@@ -142,14 +144,14 @@ def main(argv=None):
             cvs.append(cv)
             meta_variants[spec.name] = {"aciklama": desc, "ek_analiz": exploratory}
             # Her varyanttan sonra yaz: çalıştırma yarıda kalırsa bitenler kaybolmasın
-            pd.concat(h1s).to_csv(tables / "h1_baglanti.csv", index=False)
-            pd.concat(h2s).to_csv(tables / "h2_kirilganlik.csv", index=False)
-            pd.concat(cvs).to_csv(tables / "h2_egriler.csv", index=False)
+            pd.concat(h1s).to_csv(out.h1 / "h1_baglanti.csv", index=False)
+            pd.concat(h2s).to_csv(out.h2 / "h2_kirilganlik.csv", index=False)
+            pd.concat(cvs).to_csv(out.h2 / "h2_egriler.csv", index=False)
     meta = {"n_rand": a.n_rand, "n_perm": a.n_perm, "deterministik_senaryo_tekrari": 100,
             "ana_etkilesim_tipleri": sorted(CORE_TYPES),
             "genis_etkilesim_tipleri": sorted(BROAD_TYPES),
             "ana_agdan_cikarilan_kaynaklar": list(MAIN_DROP),
             "kesin_kopyalar_cikarildi": True,
             "karsilastirma_tanimlari": FOOD_DEFS, "varyantlar": meta_variants}
-    (out / "run_meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
-    print("Bitti:", out)
+    out.meta.write_text(json.dumps(meta, indent=2, ensure_ascii=False))
+    print("Bitti:", out.root)
