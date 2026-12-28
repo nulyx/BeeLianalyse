@@ -151,9 +151,7 @@ def two_sample(p: pd.DataFrame, value: str, food_col: str = "is_food") -> dict:
     a = p.loc[p[food_col], value]
     b = p.loc[~p[food_col], value]
     mw = stats.mannwhitneyu(a, b, alternative="two-sided")
-    ks = stats.ks_2samp(a, b)
     return {"median_food": a.median(), "median_other": b.median(),
             "mean_food": a.mean(), "mean_other": b.mean(),
             "p_mannwhitney": mw.pvalue,
-            "cliffs_delta": 2 * mw.statistic / (len(a) * len(b)) - 1,
-            "ks_D": ks.statistic, "p_ks": ks.pvalue}
+            "cliffs_delta": 2 * mw.statistic / (len(a) * len(b)) - 1}

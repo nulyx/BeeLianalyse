@@ -5,7 +5,7 @@ karşılaştırma hem ham hem kontrollü verilir (`analysis/stats.py`, `analysis
 
 | Test | Ne yapar? |
 |---|---|
-| Mann-Whitney, KS, Cliff's δ | İki grubun ham dağılımını karşılaştırır |
+| Mann-Whitney, Cliff's δ | İki grubun ham dağılımını karşılaştırır |
 | Seyreltme | Her bitkiden 10 kayıt çekerek bağlantı sayısını karşılaştırır |
 | Tabakalı permütasyon | Gıda etiketlerini aynı familya ve benzer kayıt sayısı içinde karıştırır (2000 kez) |
 | Negatif binom regresyon | Bağlantı ~ gıda + log(kayıt); ikinci modelde kaynak sayısı da eklenir |

@@ -4,6 +4,14 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Formüller sadeleştirildi
+- `formuller.md` 18 formülden 9'a indi. Eşleştirme ve eğri altı alan "ek kontroller" altında bir cümleye
+  indi ama kodda ve tablolarda duruyor. Daire yarıçapı ve bal arısı payı belgeden çıktı, kodda duruyor.
+- Kolmogorov-Smirnov testi koddan ve tablolardan çıkarıldı: ham farkı Mann-Whitney ve Cliff's δ zaten
+  ölçüyor, hiçbir kararda kullanılmıyordu. Son sonucu (ana ağ, H1): D = 0,15, p = 3e-08.
+- Seçim sonuca göre yapılmadı; H1'i en çok zayıflatan testler (kaynak sayılı regresyon, seyreltme) kaldı.
+  Tablolardaki öbür bütün sayılar birebir aynı.
+
 ### Duyarlılık analizlerindeki yuvarlama düzeltildi
 - `bitkiler/ana.csv` okunurken sayıların son basamağı yuvarlanıyor, eşit değerler ayrılıyor ve sıra
   testleri ana tablodan biraz farklı çıkıyordu (p farkı en çok 0,004). Dosya artık tam hassasiyetle
