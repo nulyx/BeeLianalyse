@@ -32,6 +32,7 @@ results/
 | `ari_cinsleri/<varyant>.png`, `.csv` | Aynı grafik ve tablo, 30 arı cinsi için; `n_species` cinsin ağdaki tür sayısı |
 | `bitki_turleri/<varyant>.png`, `.csv` | En çok kaydı olan 30 bitki türü; çizgi ortak arı türü sayısı (`shared_bees`), renk gıda sınıfı |
 | `bitki_cinsleri/<varyant>.png`, `.csv` | Aynısı, 30 bitki cinsi için; renk cinste gıda türü olup olmadığı |
+| `<dört ilişki klasörü>/<varyant>_oran.png` | Aynı türler ya da cinsler: daireler eşit, çizgi Jaccard oranı |
 | [`h1_baglanti/h1_baglanti.csv`](../../results/h1_baglanti/h1_baglanti.csv) | H1: her varyant ve gıda tanımı için ham, seyreltilmiş, permütasyon, NB regresyon ve eşleştirilmiş çift sonuçları (7.2) |
 | [`h2_dayaniklilik/h2_kirilganlik.csv`](../../results/h2_dayaniklilik/h2_kirilganlik.csv) | H2: her varyant, senaryo ve ölçüt için ham testler, permütasyon ve bağlantı + kayıt kontrollü model (`ayni_baglanti_coef`) (7.3–7.6) |
 | [`h2_dayaniklilik/h2_egriler.csv`](../../results/h2_dayaniklilik/h2_egriler.csv) | Simülasyon eğrileri: her çıkarma oranında grup ortalaması ve %95 aralık |

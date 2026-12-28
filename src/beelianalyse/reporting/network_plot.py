@@ -24,6 +24,7 @@ class Style:
 
     unit: str  # "arı türü"
     link: str  # "ortak bitki sayısı"
+    whole: str  # "farklı bitki sayısı"
     color_title: str
     legend: dict[str, tuple[str, str]]  # grup -> (lejant yazısı, renk)
 
@@ -36,13 +37,18 @@ PLANT_LEGEND = {g: (t, COLORS[g]) for g, t in (
 PLANT_GENUS_LEGEND = {"gida": ("En az bir gıda türü olan cins", COLORS["gida"]),
                       "diger": ("Gıda türü olmayan cins", COLORS["diger"])}
 
-BEE_SPECIES = Style("arı türü", "ortak bitki sayısı", "Renk: cins", BEE_LEGEND)
-BEE_GENERA = Style("arı cinsi", "ortak bitki sayısı", "Renk: cins", BEE_LEGEND)
-PLANT_SPECIES = Style("bitki türü", "ortak arı türü sayısı", "Renk: kullanım", PLANT_LEGEND)
-PLANT_GENERA = Style("bitki cinsi", "ortak arı türü sayısı", "Renk: kullanım", PLANT_GENUS_LEGEND)
+BEE_SPECIES = Style("arı türü", "ortak bitki sayısı", "farklı bitki sayısı",
+                    "Renk: cins", BEE_LEGEND)
+BEE_GENERA = Style("arı cinsi", "ortak bitki sayısı", "farklı bitki sayısı",
+                    "Renk: cins", BEE_LEGEND)
+PLANT_SPECIES = Style("bitki türü", "ortak arı türü sayısı", "farklı arı türü sayısı",
+                      "Renk: kullanım", PLANT_LEGEND)
+PLANT_GENERA = Style("bitki cinsi", "ortak arı türü sayısı", "farklı arı türü sayısı",
+                      "Renk: kullanım", PLANT_GENUS_LEGEND)
 
 INK, MUTED, EDGE = "#191919", "#666666", "#5b6470"
 MAX_RADIUS = 0.17  # en büyük dairenin yarıçapı (halka yarıçapı 1)
+EQUAL_RADIUS = 0.055  # oran grafiğinde bütün dairelerin yarıçapı
 MAX_WIDTH = 13.0  # en kalın çizgi (punto)
 MEAN_WIDTH = 2.0  # ortalama kalınlık bunu aşarsa bütün çizgiler aynı oranda incelir
 MAX_LABEL = 32  # daha uzun etiket varsa yazılar küçülür (harf)
@@ -70,14 +76,14 @@ def _angles(radius: np.ndarray) -> np.ndarray:
     return np.pi / 2 - (np.cumsum(need) - need / 2 - need[0] / 2)
 
 
-def _round_steps(top: float) -> list[int]:
+def _round_steps(top: float, whole: bool = True) -> list[float]:
     """Lejant için en büyük değere yakın üç yuvarlak sayı."""
     steps = []
     for share in (0.1, 0.4, 0.9):
-        v = max(top * share, 1)
-        unit = 10 ** int(np.floor(np.log10(v)))
-        steps.append(int(v // unit * unit))
-    return sorted(set(steps))
+        v = max(top * share, 1) if whole else top * share
+        digits = -int(np.floor(np.log10(v)))
+        steps.append(round(np.floor(v * 10.0**digits) / 10.0**digits, max(digits, 0)))
+    return sorted({int(x) for x in steps} if whole else set(steps))
 
 
 def bee_groups(names: pd.Series) -> pd.Series:
@@ -86,15 +92,17 @@ def bee_groups(names: pd.Series) -> pd.Series:
 
 
 def plot_network(nodes: pd.DataFrame, pairs: pd.DataFrame, side: Side, groups: pd.Series,
-                 style: Style, path: Path, title: str):
+                 style: Style, path: Path, title: str, ratio: bool = False):
     """Daire alanı kayıt, çizgi kalınlığı ortak bağlantı sayısıyla doğru orantılıdır.
 
+    ratio=True: bütün daireler eşit, çizgi kalınlığı Jaccard oranıyla doğru orantılıdır.
     groups: nodes ile aynı sırada, her dairenin style.legend içindeki renk grubu.
     """
-    names, common = nodes[side.node], f"shared_{side.partners}"
+    names, common = nodes[side.node], "jaccard" if ratio else f"shared_{side.partners}"
     top_records = nodes["n_records"].max()
-    top_shared = max(pairs[common].max(), 1)
-    radius = _fit_radius(nodes["n_records"].to_numpy() / top_records)
+    top_shared = pairs[common].max() or 1
+    share = nodes["n_records"].to_numpy() / top_records
+    radius = np.full(len(nodes), EQUAL_RADIUS) if ratio else _fit_radius(share)
     max_width = min(MAX_WIDTH, MEAN_WIDTH * top_shared / max(pairs[common].mean(), 1e-9))
     angle = _angles(radius)
     xy = np.column_stack([np.cos(angle), np.sin(angle)])
@@ -108,8 +116,10 @@ def plot_network(nodes: pd.DataFrame, pairs: pd.DataFrame, side: Side, groups: p
         (x1, y1), (x2, y2) = pos[n1], pos[n2]
         ax.plot([x1, x2], [y1, y2], color=EDGE, lw=max_width * w, alpha=0.12 + 0.5 * w,
                 solid_capstyle="butt", zorder=1)
-    labels = [f"{name[0].upper()}{name[1:]} ({n:,})".replace(",", ".")
-              for name, n in zip(names, nodes["n_records"], strict=True)]
+    labels = [f"{name[0].upper()}{name[1:]}" for name in names]
+    if not ratio:
+        labels = [f"{t} ({n:,})".replace(",", ".")
+                  for t, n in zip(labels, nodes["n_records"], strict=True)]
     if "n_species" in nodes:
         labels = [f"{t} · {k} tür" for t, k in zip(labels, nodes["n_species"], strict=True)]
     fontsize = 11 * min(1, MAX_LABEL / max(map(len, labels)))
@@ -131,14 +141,18 @@ def plot_network(nodes: pd.DataFrame, pairs: pd.DataFrame, side: Side, groups: p
     ax.add_artist(ax.legend(
         [Line2D([], [], marker="o", ls="", ms=10, color=c) for _, c in dots],
         [t for t, _ in dots], title=style.color_title, loc="lower left", **look))
-    steps = _round_steps(top_shared)
+    steps = _round_steps(top_shared, whole=not ratio)
     ax.legend([Line2D([], [], color=EDGE, lw=max_width * s / top_shared,
                       alpha=0.12 + 0.5 * s / top_shared) for s in steps],
-              [str(s) for s in steps], title=f"Çizgi: {style.link}", loc="lower right",
+              [str(s).replace(".", ",") for s in steps],
+              title="Çizgi: " + ("ortaklık oranı" if ratio else style.link), loc="lower right",
               handlelength=3, labelspacing=0.8, **look)
     fig.suptitle(title, fontsize=17, color=INK, y=0.975)
-    fig.text(0.5, 0.935, f"En çok kaydı olan {len(nodes)} {style.unit}. Daire alanı ve "
-             f"parantez içi: kayıt sayısı. Çizgi kalınlığı: {style.link}.",
+    note = ("Daireler eşit. Çizgi kalınlığı: "
+            f"{style.link} / ikisinin toplam {style.whole} (Jaccard)."
+            if ratio else
+            f"Daire alanı ve parantez içi: kayıt sayısı. Çizgi kalınlığı: {style.link}.")
+    fig.text(0.5, 0.935, f"En çok kaydı olan {len(nodes)} {style.unit}. {note}",
              ha="center", fontsize=12, color=MUTED)
     fig.subplots_adjust(left=0.02, right=0.98, bottom=0.02, top=0.93)
     fig.savefig(path, dpi=130, facecolor="white")

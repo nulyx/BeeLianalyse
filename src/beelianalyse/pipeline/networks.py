@@ -29,8 +29,10 @@ def _write(e: pd.DataFrame, side: Side, group_of, style: plot.Style, stem: Path,
     nodes = top_nodes(e, side)
     pairs = shared_partners(e, nodes, side)
     pairs.to_csv(stem.with_suffix(".csv"), index=False)
-    plot.plot_network(nodes, pairs, side, group_of(nodes[side.node]), style,
-                      stem.with_suffix(".png"), title)
+    groups = group_of(nodes[side.node])
+    plot.plot_network(nodes, pairs, side, groups, style, stem.with_suffix(".png"), title)
+    plot.plot_network(nodes, pairs, side, groups, style, stem.with_name(f"{stem.name}_oran.png"),
+                      title.replace("ilişkiler", "benzerlik"), ratio=True)
 
 
 def write_networks(e: pd.DataFrame, p: pd.DataFrame, out: ResultPaths, name: str, desc: str):

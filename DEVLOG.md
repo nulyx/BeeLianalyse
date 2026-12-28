@@ -4,6 +4,10 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Oranlı ilişki grafikleri eklendi
+- Dört ilişki klasöründe `<varyant>_oran.png`: daireler eşit, çizgi Jaccard oranı. Çok gözlenen türlerin
+  baskın görünmesini azaltır. Kayıt sayısına bölmek en az gözlenenleri öne çıkardığı için seçilmedi.
+
 ### Bitki türleri ve cinsleri için ilişki grafikleri eklendi
 - `bitki_turleri/` ve `bitki_cinsleri/`: çizgi ortak arı türü sayısı, daire kayıt sayısı, renk gıda
   sınıfı. Arı kodu iki yan için ortak hâle getirildi (`analysis/overlap.py`, `pipeline/networks.py`).

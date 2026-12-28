@@ -187,6 +187,16 @@ gıda bitkileri. En çok ortak arı karahindiba ile elma arasında (121 tür).
 
 ![Ana ağda en çok kaydı olan 30 bitki cinsi ve ortak arıları](results/bitki_cinsleri/ana.png)
 
+Çok gözlenen türlerin çizgisi doğal olarak kalın çıkar. **Oran grafikleri** bu etkiyi azaltır: daireler
+eşit, çizgi ortak bağlantıların toplam içindeki payı (Jaccard).
+
+| Ana ağ | Ortak sayısı | Oran |
+|---|:-:|:-:|
+| Arı türleri | [🕸️](results/ari_turleri/ana.png) | [⚖️](results/ari_turleri/ana_oran.png) |
+| Arı cinsleri | [🕸️](results/ari_cinsleri/ana.png) | [⚖️](results/ari_cinsleri/ana_oran.png) |
+| Bitki türleri | [🕸️](results/bitki_turleri/ana.png) | [⚖️](results/bitki_turleri/ana_oran.png) |
+| Bitki cinsleri | [🕸️](results/bitki_cinsleri/ana.png) | [⚖️](results/bitki_cinsleri/ana_oran.png) |
+
 📄 [Tam rapor](docs/raporlar/08-tur-iliskileri.md) ·
 📊 [Arı türleri](results/ari_turleri/ana.csv) · [Arı cinsleri](results/ari_cinsleri/ana.csv) ·
 [Bitki türleri](results/bitki_turleri/ana.csv) · [Bitki cinsleri](results/bitki_cinsleri/ana.csv)
