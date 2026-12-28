@@ -1,4 +1,4 @@
-# Arı türleri arasındaki ilişkiler
+# Arı türleri ve cinsleri arasındaki ilişkiler
 
 İki arı türünün ilişkisi, ikisinin de bağlandığı **ortak bitki türü sayısıyla** ölçülür. Bu bölüm
 betimleyicidir; H1 ve H2 testlerine girmez.
@@ -24,12 +24,27 @@ betimleyicidir; H1 ve H2 testlerine girmez.
   *B. pascuorum* – *B. lapidarius* (0,51).
 - *Trigona corvina* neredeyse yalnız: hiçbir türle 13'ten fazla ortak bitkisi yok.
 
+## Cinsler arasında
+
+![Ana ağda arı cinsleri arasındaki ilişkiler](../../results/ari_cinsleri/ana.png)
+
+Tür grafiğindeki 30 türün 23'ü *Bombus* olduğu için öbür arılar orada az görünür. Cins grafiği bütün
+türleri cinslerinde toplar; bir bitki, cinsin kaç türüyle bağlantılı olursa olsun bir kez sayılır.
+
+- **En çok ortak bitki** *Bombus* ile *Apis* arasında: 1.870 bitki. Oranca en benzer çift de bu
+  (Jaccard 0,36).
+- Onları oranca *Lasioglossum* – *Halictus* (0,35) ve *Andrena* – *Lasioglossum* (0,33) izliyor.
+- *Bombus* 106.561 kayıtla ağın en çok gözlenen cinsi; ikinci sıradaki *Apis* 30.701 kayıtta.
+
 ## Dikkat
 
+- Çok türü olan cinsler, sırf tür sayıları yüzünden daha çok bitkiye bağlı görünür. Örneğin
+  *Andrena* 420, *Apis* 5 türle temsil ediliyor; tür sayısı grafikte adın yanında yazar.
 - Kayıt sayısı türün doğadaki bolluğu değil, ne kadar sık **gözlendiğidir**.
 - Çok gözlenen türlerin daha çok bitkisi, dolayısıyla daha çok ortak bitkisi görünür. Benzerlik için
   tablodaki `jaccard` sütununa da bakılmalı.
 - Farklı kıtalarda yaşayan türler de aynı bitkiyi paylaşabilir; ortak bitki, türlerin aynı yerde
   birlikte bulunduğunu ya da rekabet ettiğini göstermez.
 
-Tablo: [`ari_turleri/ana.csv`](../../results/ari_turleri/ana.csv)
+Tablolar: [`ari_turleri/ana.csv`](../../results/ari_turleri/ana.csv),
+[`ari_cinsleri/ana.csv`](../../results/ari_cinsleri/ana.csv)

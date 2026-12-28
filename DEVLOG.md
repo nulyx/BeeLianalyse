@@ -4,6 +4,10 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Arı cinsleri arası ilişki grafiği eklendi
+- Tür grafiğindeki 30 türün 23'ü *Bombus* olduğu için aynı grafik ve tablo cins düzeyinde de üretiliyor
+  (`ari_cinsleri/<varyant>`). Tür sayısı cins adının yanında yazıyor.
+
 ### `results/` konu klasörlerine ayrıldı
 - `tables/` ve `figures/` yerine her konunun kendi klasörü var; tablo ve grafik yan yana duruyor.
   Dosya adı artık yalnızca varyant adı (`tables/bitkiler_ana.csv` → `bitkiler/ana.csv`).

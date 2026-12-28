@@ -10,6 +10,7 @@ results/
 ├── h1_baglanti/       H1 testleri ve bağlantı grafikleri
 ├── h2_dayaniklilik/   H2 testleri, simülasyon eğrileri ve grafikleri
 ├── ari_turleri/       arı türlerinin ortak bitkileri
+├── ari_cinsleri/      arı cinslerinin ortak bitkileri
 ├── duyarlilik/        gıda tanımı ve tekrarlı kayıt duyarlılığı
 └── run_meta.json      çalıştırma ayarları
 ```
@@ -26,6 +27,7 @@ results/
 | `h2_dayaniklilik/<varyant>.png` | 3×3 panel: sütunlar kayıp senaryoları, satırlar ölçütler; bantlar %95 aralık (7.3–7.5) |
 | `ari_turleri/<varyant>.png` | En çok kaydı olan 30 arı türü: daire alanı kayıt sayısı, çizgi kalınlığı ortak bitki sayısı ([rapor](../raporlar/08-ari-iliskileri.md)) |
 | `ari_turleri/<varyant>.csv` | Bu 30 türün bütün çiftleri: ortak bitki sayısı (`shared_plants`), ortaklık oranı (`jaccard`), iki türün bitki ve kayıt sayıları |
+| `ari_cinsleri/<varyant>.png`, `.csv` | Aynı grafik ve tablo, 30 arı cinsi için; `n_species` cinsin ağdaki tür sayısı |
 | [`h1_baglanti/h1_baglanti.csv`](../../results/h1_baglanti/h1_baglanti.csv) | H1: her varyant ve gıda tanımı için ham, seyreltilmiş, permütasyon, NB regresyon ve eşleştirilmiş çift sonuçları (7.2) |
 | [`h2_dayaniklilik/h2_kirilganlik.csv`](../../results/h2_dayaniklilik/h2_kirilganlik.csv) | H2: her varyant, senaryo ve ölçüt için ham testler, permütasyon ve bağlantı + kayıt kontrollü model (`ayni_baglanti_coef`) (7.3–7.6) |
 | [`h2_dayaniklilik/h2_egriler.csv`](../../results/h2_dayaniklilik/h2_egriler.csv) | Simülasyon eğrileri: her çıkarma oranında grup ortalaması ve %95 aralık |

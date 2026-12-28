@@ -162,7 +162,7 @@ oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 
 ---
 
-## 🕸️ Arı türleri arasındaki ilişkiler
+## 🕸️ Arı türleri ve cinsleri arasındaki ilişkiler
 
 ![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/ari_turleri/ana.png)
 
@@ -171,8 +171,15 @@ kalınsa** iki türün o kadar çok ortak bitkisi var. En çok kaydı olan 30 t�
 
 En çok ortak bitki bal arısı ile *Bombus terrestris* arasında (709). Oranca en benzer çift ise
 *Bombus lapidarius* ile *Bombus lucorum*: bitkilerinin %52'si ortak.
+
+Bu 30 türün 23'ü *Bombus*. Bütün arı çeşitliliğini görmek için aynı grafik **cinsler** arasında:
+
+![Ana ağda en çok kaydı olan 30 arı cinsi ve ortak bitkileri](results/ari_cinsleri/ana.png)
+
+<sub>Adın yanındaki tür sayısına dikkat: çok türü olan cinsler doğal olarak daha çok bitkiye bağlı.</sub>
+
 📄 [Tam rapor](docs/raporlar/08-ari-iliskileri.md) ·
-📊 [Tablo](results/ari_turleri/ana.csv)
+📊 [Tür tablosu](results/ari_turleri/ana.csv) · [Cins tablosu](results/ari_cinsleri/ana.csv)
 
 ---
 
@@ -188,15 +195,15 @@ En çok ortak bitki bal arısı ile *Bombus terrestris* arasında (709). Oranca 
 <details>
 <summary><b>🖼️ Diğer varyantların grafikleri</b></summary>
 
-| Varyant | Bağlantı | Simülasyon | Arı ilişkileri |
-|---|:-:|:-:|:-:|
-| Bal arısı hariç | [📈](results/h1_baglanti/apis_haric.png) | [📉](results/h2_dayaniklilik/apis_haric.png) | [🕸️](results/ari_turleri/apis_haric.png) |
-| Geniş etkileşim | [📈](results/h1_baglanti/genis_etkilesim.png) | [📉](results/h2_dayaniklilik/genis_etkilesim.png) | [🕸️](results/ari_turleri/genis_etkilesim.png) |
-| Geniş etkileşim, bal arısı hariç | [📈](results/h1_baglanti/genis_etkilesim_apis_haric.png) | [📉](results/h2_dayaniklilik/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_turleri/genis_etkilesim_apis_haric.png) |
-| En az 5 kayıt | [📈](results/h1_baglanti/en_az_5_kayit.png) | [📉](results/h2_dayaniklilik/en_az_5_kayit.png) | [🕸️](results/ari_turleri/en_az_5_kayit.png) |
-| Reji Chacko dahil | [📈](results/h1_baglanti/reji_chacko_dahil.png) | [📉](results/h2_dayaniklilik/reji_chacko_dahil.png) | [🕸️](results/ari_turleri/reji_chacko_dahil.png) |
-| Kuzey Amerika (ek) | [📈](results/h1_baglanti/kuzey_amerika.png) | [📉](results/h2_dayaniklilik/kuzey_amerika.png) | [🕸️](results/ari_turleri/kuzey_amerika.png) |
-| Avrupa (ek) | [📈](results/h1_baglanti/avrupa.png) | [📉](results/h2_dayaniklilik/avrupa.png) | [🕸️](results/ari_turleri/avrupa.png) |
+| Varyant | Bağlantı | Simülasyon | Arı türleri | Arı cinsleri |
+|---|:-:|:-:|:-:|:-:|
+| Bal arısı hariç | [📈](results/h1_baglanti/apis_haric.png) | [📉](results/h2_dayaniklilik/apis_haric.png) | [🕸️](results/ari_turleri/apis_haric.png) | [🕸️](results/ari_cinsleri/apis_haric.png) |
+| Geniş etkileşim | [📈](results/h1_baglanti/genis_etkilesim.png) | [📉](results/h2_dayaniklilik/genis_etkilesim.png) | [🕸️](results/ari_turleri/genis_etkilesim.png) | [🕸️](results/ari_cinsleri/genis_etkilesim.png) |
+| Geniş etkileşim, bal arısı hariç | [📈](results/h1_baglanti/genis_etkilesim_apis_haric.png) | [📉](results/h2_dayaniklilik/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_turleri/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_cinsleri/genis_etkilesim_apis_haric.png) |
+| En az 5 kayıt | [📈](results/h1_baglanti/en_az_5_kayit.png) | [📉](results/h2_dayaniklilik/en_az_5_kayit.png) | [🕸️](results/ari_turleri/en_az_5_kayit.png) | [🕸️](results/ari_cinsleri/en_az_5_kayit.png) |
+| Reji Chacko dahil | [📈](results/h1_baglanti/reji_chacko_dahil.png) | [📉](results/h2_dayaniklilik/reji_chacko_dahil.png) | [🕸️](results/ari_turleri/reji_chacko_dahil.png) | [🕸️](results/ari_cinsleri/reji_chacko_dahil.png) |
+| Kuzey Amerika (ek) | [📈](results/h1_baglanti/kuzey_amerika.png) | [📉](results/h2_dayaniklilik/kuzey_amerika.png) | [🕸️](results/ari_turleri/kuzey_amerika.png) | [🕸️](results/ari_cinsleri/kuzey_amerika.png) |
+| Avrupa (ek) | [📈](results/h1_baglanti/avrupa.png) | [📉](results/h2_dayaniklilik/avrupa.png) | [🕸️](results/ari_turleri/avrupa.png) | [🕸️](results/ari_cinsleri/avrupa.png) |
 
 </details>
 
