@@ -26,6 +26,7 @@ Arşiv: [ilk analiz raporu](raporlar/arsiv/ilk-analiz.md) (eski, sayıları gün
 - [Ağ ve varyantlar](yontem/ag-ve-varyantlar.md)
 - [Arı kaybı simülasyonu](yontem/simulasyon.md)
 - [İstatistiksel testler](yontem/istatistik.md)
+- [Formüller](yontem/formuller.md)
 
 ## Geliştirme
 

@@ -4,6 +4,9 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Formül belgesi eklendi
+- `docs/yontem/formuller.md`: projedeki bütün formüller, amaçları ve hangi dosyada oldukları.
+
 ### Arı cinsleri arası ilişki grafiği eklendi
 - Tür grafiğindeki 30 türün 23'ü *Bombus* olduğu için aynı grafik ve tablo cins düzeyinde de üretiliyor
   (`ari_cinsleri/<varyant>`). Tür sayısı cins adının yanında yazıyor.
