@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 472 472" role="img" aria-labelledby="t">
+  <title id="t">BeeLianalyse logosu: petek içinde bir arı ve bağlandığı bitkiler</title>
+  <!-- Petek; köşeleri ağın düğümleri -->
+  <path d="M256 64 422.3 160V352L256 448 89.7 352V160Z" fill="#FFC933" stroke="#F2A900" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Bağlantılar -->
+  <g stroke="#2B2118" stroke-width="9" stroke-linecap="round" opacity=".55">
+    <path d="M256 256 256 64M256 256 422.3 160M256 256 422.3 352M256 256 256 448M256 256 89.7 352M256 256 89.7 160"/>
+  </g>
+  <!-- Arı -->
+  <g transform="rotate(30 256 256)">
+    <g fill="#FFFFFF" stroke="#2B2118" stroke-width="8">
+      <ellipse cx="184" cy="222" rx="70" ry="36" transform="rotate(22 184 222)"/>
+      <ellipse cx="328" cy="222" rx="70" ry="36" transform="rotate(-22 328 222)"/>
+      <ellipse cx="200" cy="272" rx="50" ry="25" transform="rotate(-18 200 272)"/>
+      <ellipse cx="312" cy="272" rx="50" ry="25" transform="rotate(18 312 272)"/>
+    </g>
+    <g fill="none" stroke="#2B2118" stroke-width="8" stroke-linecap="round">
+      <path d="M244 160Q236 136 216 130M268 160Q276 136 296 130"/>
+    </g>
+    <clipPath id="b"><path d="M256 214C300 214 308 256 302 290 296 326 274 350 256 362 238 350 216 326 210 290 204 256 212 214 256 214Z"/></clipPath>
+    <g clip-path="url(#b)">
+      <path fill="#F2A900" d="M190 200H322V370H190Z"/>
+      <path fill="#2B2118" d="M190 246H322V270H190ZM190 292H322V316H190ZM190 336H322V370H190Z"/>
+    </g>
+    <path d="M256 214C300 214 308 256 302 290 296 326 274 350 256 362 238 350 216 326 210 290 204 256 212 214 256 214Z" fill="none" stroke="#2B2118" stroke-width="8"/>
+    <circle cx="256" cy="212" r="32" fill="#2B2118"/>
+    <circle cx="256" cy="172" r="23" fill="#2B2118"/>
+  </g>
+  <!-- Bitkiler: turuncu gıda, yeşil diğer -->
+  <g stroke="#FFFFFF" stroke-width="8">
+    <g fill="#2E9E5B"><circle cx="256" cy="64" r="30"/><circle cx="422.3" cy="352" r="30"/><circle cx="89.7" cy="352" r="30"/><circle cx="89.7" cy="160" r="22"/></g>
+    <g fill="#D95F02"><circle cx="422.3" cy="160" r="36"/><circle cx="256" cy="448" r="26"/></g>
+  </g>
+</svg>

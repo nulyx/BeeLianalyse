@@ -4,6 +4,10 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 28 Aralık 2026
 
+### Logo eklendi
+- `docs/gorsel/logo.svg`: petek içinde bir arı ve bağlandığı bitkiler. README başlığındaki emojinin
+  yerini aldı.
+
 ### Formül belgesi eklendi
 - `docs/yontem/formuller.md`: projedeki bütün formüller, amaçları ve hangi dosyada oldukları.
   Önem sırasına dizildi; her birinin altında sade bir açıklama var.

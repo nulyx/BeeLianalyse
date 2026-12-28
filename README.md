@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🐝 BeeLianalyse
+<img src="docs/gorsel/logo.svg" alt="BeeLianalyse logosu: petek içinde bir arı ve bağlandığı bitkiler" width="180">
+
+# BeeLianalyse
 
 ### Gıda bitkileri arı–bitki ağında ayrıcalıklı mı?
 

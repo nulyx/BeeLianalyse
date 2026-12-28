@@ -4,6 +4,7 @@
 |---|---|
 | [`raporlar/`](raporlar/) | Analiz sonuçları, konu başına bir rapor |
 | [`yontem/`](yontem/) | Verinin nasıl işlendiği ve testlerin nasıl yapıldığı |
+| [`gorsel/`](gorsel/) | Logo |
 | [`gelistirme/`](gelistirme/) | Kod yapısı, çıktı dosyaları, sonuçları yeniden üretme |
 
 ## Raporlar
