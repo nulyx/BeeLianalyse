@@ -237,11 +237,15 @@ pip install -e ".[dev]"
 ```bash
 python -m beelianalyse.data.download  # ham veriyi indir ve doğrula
 python -m beelianalyse.data.load      # CSV -> parquet
-python -m beelianalyse.pipeline       # tüm analiz -> results/
+python -m beelianalyse.pipeline       # ana analiz -> results/
+
+# duyarlılık tabloları -> results/duyarlilik/ (ana komuttan sonra)
+python -m beelianalyse.pipeline.label_sensitivity
+python -m beelianalyse.pipeline.duplicate_sensitivity
 ```
 
 > [!TIP]
-> Son komut `results/` altındaki tabloların üzerine yazar. Denemeler için ayrı klasör ve hızlı
+> Son üç komut `results/` altındaki tabloların üzerine yazar. Denemeler için ayrı klasör ve hızlı
 > ayarlar: [Yeniden üretme](docs/gelistirme/yeniden-uretme.md).
 
 ## <img src="docs/gorsel/simge/varyant.svg" width="28" align="top" alt=""> Testler
