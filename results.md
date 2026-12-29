@@ -1,6 +1,6 @@
 # <img src="docs/gorsel/simge/grafik.svg" width="32" align="top" alt=""> Sonuç grafikleri
 
-Açıklamalı sonuç raporu: [`sonuclar-v1` sürümü](https://github.com/nulyx/BeeLianalyse/releases/tag/sonuclar-v1)
+Açıklamalı sonuç raporu: [`sonuclar-v1` sürümü](https://github.com/nulyx/BeeLianalyse/releases)
 
 ## <img src="docs/gorsel/simge/h1.svg" width="28" align="top" alt=""> H1: bağlantı sayısı
 

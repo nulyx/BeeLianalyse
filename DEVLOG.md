@@ -4,8 +4,8 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 29 Aralık 2026
 
-### Sonuç raporu sürüm olarak yayınlandı, belgeler görselleştirildi
-- Bütün raporlar tek belgede `sonuclar-v1` GitHub sürümünde. Depodaki `results.md` yalnızca grafikleri
+### Sonuç raporu hazırlandı, belgeler görselleştirildi
+- Bütün raporlar `sonuclar-v1` GitHub sürümü için tek belgede toplandı (yayınlanması `PLAN.md`'de). Depodaki `results.md` yalnızca grafikleri
   gösterir; README'deki varyant tablosu oraya taşındı.
 - `docs/` belgelerinde anlatım, `results/` içindeki ilgili grafikle desteklendi.
 - Emoji yerine logodaki petekten türetilen semboller kullanılıyor (`docs/gorsel/simge/`).

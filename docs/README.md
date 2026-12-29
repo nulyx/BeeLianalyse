@@ -9,7 +9,7 @@
 
 ## Raporlar
 
-Hepsi tek belgede: [sonuç raporu, `sonuclar-v1` sürümü](https://github.com/nulyx/BeeLianalyse/releases/tag/sonuclar-v1). Yalnız grafikler:
+Hepsi tek belgede: [sonuç raporu, `sonuclar-v1` sürümü](https://github.com/nulyx/BeeLianalyse/releases). Yalnız grafikler:
 [`results.md`](../results.md).
 
 1. [Veri ve ana ağ](raporlar/01-veri-ve-ana-ag.md)

@@ -24,7 +24,7 @@ daha çok arı türüyle bağlantılı ve arı kaybına daha dayanıklı olup ol
 [<img src="docs/gorsel/simge/h2.svg" width="20" align="top" alt=""> H2](#h2) ·
 [<img src="docs/gorsel/simge/kurulum.svg" width="20" align="top" alt=""> Kurulum](#kurulum) ·
 [<img src="docs/gorsel/simge/grafik.svg" width="20" align="top" alt=""> Grafikler](results.md) ·
-[<img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> Sonuç raporu](https://github.com/nulyx/BeeLianalyse/releases/tag/sonuclar-v1) ·
+[<img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> Sonuç raporu](https://github.com/nulyx/BeeLianalyse/releases) ·
 [<img src="docs/gorsel/simge/belge.svg" width="20" align="top" alt=""> Belgeler](docs/README.md)
 
 </div>

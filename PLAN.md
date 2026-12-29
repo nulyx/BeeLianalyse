@@ -4,6 +4,8 @@ Yapılacak işler, önem sırasıyla. Biten iş buradan silinir ve [`DEVLOG.md`]
 
 ## Öncelikli
 
+- [ ] **Sonuç raporunu yayınla.** Hazır `results.md`, `sonuclar-v1` etiketiyle GitHub sürümü olarak
+      yayınlanmalı; bulut oturumunun sürüm oluşturma izni yok.
 - [ ] **Denetim tablolarını onayla.** `data/audit/gida_denetimi.csv` ve `gida_urun_turu.csv`
       taslaktır; bir proje üyesi `onay` sütununu doldurmalı.
 - [ ] **Ana gıda tanımına karar ver.** Kullanım kaydı olmayan 2.800 bitki "diğer" grubunda mı kalsın,
