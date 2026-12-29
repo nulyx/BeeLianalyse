@@ -1,4 +1,4 @@
-# Sonuçları yeniden üretme
+# <img src="../gorsel/simge/kullanim.svg" width="32" align="top" alt=""> Sonuçları yeniden üretme
 
 `data/processed/plant_food_class.csv` depoda olduğu için GRIN'i indirmek gerekmez.
 

@@ -1,7 +1,11 @@
-# Ağ ve varyantlar
+# <img src="../gorsel/simge/varyant.svg" width="32" align="top" alt=""> Ağ ve varyantlar
 
 Ağ iki parçalıdır: bir yanda bitki türleri, öbür yanda arı türleri. Bir bitkinin **bağlantı sayısı**,
 kaydı olan farklı arı türlerinin sayısıdır.
+
+Aşağıda bitkiler, ortak arı türlerine göre birbirine bağlanmış hâlde görünüyor (en çok kaydı olan 30 tür):
+
+![Ana ağda bitki türleri arasındaki ilişkiler](../../results/bitki_turleri/ana.png)
 
 ## Varyantlar
 
@@ -16,6 +20,8 @@ Tanımlar `pipeline/variants.py` içindedir.
 | `en_az_5_kayit` | En az 5 kaydı olan bitkiler |
 | `reji_chacko_dahil` | Reji Chacko ve ark. 2024 (trophiCH) derlemesi eklenmiş |
 | `kuzey_amerika`, `avrupa` | Bölgesel ek analizler, yalnızca koordinatlı kayıtlar |
+
+Her varyantın grafikleri: [`results.md`](../../results.md).
 
 Bütün varyantlarda kesin kopya kayıtlar çıkarılmıştır.
 

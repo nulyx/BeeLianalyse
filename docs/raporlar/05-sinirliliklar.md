@@ -1,11 +1,15 @@
-# Sınırlılıklar
+# <img src="../gorsel/simge/uyari.svg" width="32" align="top" alt=""> Sınırlılıklar
 
 - **Etkileşim tozlaşma demek değil.** Bir arının bitkiyi ziyaret etmesi onu tozlaştırdığını
   göstermez; kayıtlarda tozlaştırma etkinliği bilgisi yok.
 - **Diğer tozlayıcılar veride yok.** Sinek, kelebek, kuş gibi tozlayıcılar ile rüzgârla tozlaşma
   hesaba katılmıyor. Arı bağlantısını kaybeden bir bitkinin üremesi durmayabilir.
 - **Örnekleme yanlılığı en güçlü etken.** Gıda bitkileri (çoğunlukla ekili) daha sık gözlemleniyor;
-  bu yüzden ham karşılaştırmalar tek başına yanıltıcı.
+  bu yüzden ham karşılaştırmalar tek başına yanıltıcı. Aşağıda sağ panel: kayıt sayısı arttıkça
+  bağlantı sayısı da artıyor.
+
+  ![Ana ağda kayıt sayısı ile bağlantı sayısı](../../results/h1_baglanti/ana.png)
+
 - **Simülasyonlar öngörü değil.** Gerçekte hangi türlerin kaybolacağını değil, bu ağ üzerinde farklı
   kayıp senaryolarının sonuçlarını gösterir.
 - **Başka genişletilmiş kaynaklar olabilir.** Redhead ve ark. 2018 de benzer bir örüntü gösteriyor

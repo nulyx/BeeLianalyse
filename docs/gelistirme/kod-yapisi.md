@@ -1,4 +1,4 @@
-# Kod yapısı
+# <img src="../gorsel/simge/kod.svg" width="32" align="top" alt=""> Kod yapısı
 
 ```text
 src/beelianalyse/

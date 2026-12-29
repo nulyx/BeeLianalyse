@@ -1,4 +1,4 @@
-# Veri ve ana ağ
+# <img src="../gorsel/simge/veri.svg" width="32" align="top" alt=""> Veri ve ana ağ
 
 > **Durum notu.** `results/` 25 Aralık 2026'da tam bir çalıştırmayla üretildi: 8 varyantın hepsi,
 > 1000 rastgele tekrar, 2000 permütasyon (`run_meta.json`). O gün **ana analiz iki kez değişti:**
@@ -39,6 +39,13 @@ bağlantıların yaklaşık %30'u ampirik olarak belgeli. Veri de bunu gösteriy
 - **Cins düzeyinde dolgu:** Bu kaynakta en az 5 türü olan bir cinse bağlı arılar, %60 oranında
   cinsin bütün türlerine bağlı. iNaturalist'te bu oran %0,1 ([`veri/kaynak_cins_dolulugu.csv`](../../results/veri/kaynak_cins_dolulugu.csv)).
 - **Örnek:** *Osmia mustelina* bu kaynakta 957 bitkiye, diğer kaynaklarda toplam 3 bitkiye bağlı.
+
+Etkisi arı türleri grafiğinde de görülüyor. Derleme dahilken *Osmia mustelina* en çok kaydı olan 30 tür
+arasına giriyor ve birçok türe kalın çizgiyle bağlanıyor; ana ağda listede yok:
+
+| Reji Chacko dahil | Ana ağ |
+|:-:|:-:|
+| ![Reji Chacko dahil](../../results/ari_turleri/reji_chacko_dahil.png) | ![Ana ağ](../../results/ari_turleri/ana.png) |
 
 GloBI kayıtlarında türetilmiş ve belgeli bağlantılar ayırt edilemediği için kaynak bütünüyle
 çıkarıldı; bu, gerçekten gözlenmiş bir kısım bağlantının da kaybı demek.

@@ -1,4 +1,4 @@
-# H2: Gıda bitkileri arı kaybına karşı daha mı dayanıklı?
+# <img src="../gorsel/simge/h2.svg" width="32" align="top" alt=""> H2: Gıda bitkileri arı kaybına karşı daha mı dayanıklı?
 
 Üç kayıp senaryosu simüle edildi: rastgele (1000 tekrar), en fazla bağlantılı (genelci) arılar
 önce ve en az bağlantılı (uzman) arılar önce (100'er tekrar).
@@ -19,6 +19,10 @@ oranıdır (0–1; yüksek = daha dayanıklı). Ana ağ için ortalamalar:
 | Rastgele | %76 / %76 | %50 / %50 |
 | Önce genelci arılar | %13 / %15 | %6 / %6 |
 | Önce uzman arılar | %97 / %98 | %94 / %94 |
+![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](../../results/h2_dayaniklilik/ana.png)
+
+Sütunlar kayıp senaryoları, satırlar ölçütlerdir; gölgeler tekrarların %95'ini kapsar. Üst satırda gıda
+bitkileri (turuncu) biraz yukarıda; orta satırda gıda ve diğer eğrileri neredeyse üst üste.
 
 **Yorum:**
 - **Gıda bitkileri ortalamada bağlantısız kalmaya daha geç ulaşıyor.** Ortalamalar sekiz varyantın ve üç
@@ -62,7 +66,3 @@ tümleyeni (iki sıralama birbirinin tersi, toplamları ≈ 1); bu yüzden ayrı
   genelciler" senaryosunda Reji Chacko'suz varyantların hiçbirinde anlamlı bir dayanıklılık farkı
   yok. Önceki ana ağda görülen küçük avantaj (+0,025) bu derlemeden kaynaklanıyordu: derleme dahilken
   en genelci 60 arının 47'sinin bağlantılarının çoğu yalnızca ondan geliyordu.
-
-## Grafik
-
-![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](../../results/h2_dayaniklilik/ana.png)

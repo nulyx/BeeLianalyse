@@ -1,4 +1,4 @@
-# Gıda sınıflandırmasının denetimi
+# <img src="../gorsel/simge/gida.svg" width="32" align="top" alt=""> Gıda sınıflandırmasının denetimi
 
 Bütün karşılaştırmalar GRIN'den gelen "gıda" ve "diğer" etiketlerine dayanıyor. Burada iki soru
 soruldu: etiketler ne kadar doğru, yanlışlar sonucu değiştirir mi?
@@ -25,6 +25,11 @@ kaydı olan bitkiler taranırken bulunan beş yanlış eklendi ([`gida_denetimi.
   kaydı yok. Kayıt olmaması, bitkinin yenmediğini göstermez.
 - **"Gıda" grubu karışık.** 401 bitkinin 166'sı yetiştirilen ürün, 235'i yabani ya da az kullanılan
   bitki ([`gida_urun_turu.csv`](../../data/audit/gida_urun_turu.csv)).
+
+Etiketler en çok kaydı olan 30 bitkinin grafiğinde renk olarak görünür. Böğürtlen (*Rubus fruticosus*)
+ve *Camassia leichtlinii* burada gri, yani "diğer"; yakın akrabası *Camassia quamash* ise turuncu, "gıda":
+
+![Ana ağda en çok kaydı olan bitkiler ve gıda sınıfları](../../results/bitki_turleri/ana.png)
 
 ## Sonuç değişiyor mu?
 

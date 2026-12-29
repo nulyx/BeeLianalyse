@@ -1,6 +1,14 @@
-# DEVLOG
+# <img src="docs/gorsel/simge/gunluk.svg" width="32" align="top" alt=""> DEVLOG
 
 Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
+
+## 29 Aralık 2026
+
+### Sonuç raporu sürüm olarak yayınlandı, belgeler görselleştirildi
+- Bütün raporlar tek belgede `sonuclar-v1` GitHub sürümünde. Depodaki `results.md` yalnızca grafikleri
+  gösterir; README'deki varyant tablosu oraya taşındı.
+- `docs/` belgelerinde anlatım, `results/` içindeki ilgili grafikle desteklendi.
+- Emoji yerine logodaki petekten türetilen semboller kullanılıyor (`docs/gorsel/simge/`).
 
 ## 28 Aralık 2026
 

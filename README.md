@@ -19,11 +19,13 @@ daha çok arı türüyle bağlantılı ve arı kaybına daha dayanıklı olup ol
 ![Kayıt](https://img.shields.io/badge/ana_ağ-230.231_kayıt-2E86C1?style=flat-square)
 ![Ağ](https://img.shields.io/badge/ağ-3.538_arı_×_7.757_bitki-D95F02?style=flat-square)
 
-[📊 Sonuçlar](#sonuclar) ·
-[🌼 H1](#h1) ·
-[🛡️ H2](#h2) ·
-[🚀 Kurulum](#kurulum) ·
-[📚 Belgeler](docs/README.md)
+[<img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> Sonuçlar](#sonuclar) ·
+[<img src="docs/gorsel/simge/h1.svg" width="20" align="top" alt=""> H1](#h1) ·
+[<img src="docs/gorsel/simge/h2.svg" width="20" align="top" alt=""> H2](#h2) ·
+[<img src="docs/gorsel/simge/kurulum.svg" width="20" align="top" alt=""> Kurulum](#kurulum) ·
+[<img src="docs/gorsel/simge/grafik.svg" width="20" align="top" alt=""> Grafikler](results.md) ·
+[<img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> Sonuç raporu](https://github.com/nulyx/BeeLianalyse/releases/tag/sonuclar-v1) ·
+[<img src="docs/gorsel/simge/belge.svg" width="20" align="top" alt=""> Belgeler](docs/README.md)
 
 </div>
 
@@ -31,12 +33,12 @@ daha çok arı türüyle bağlantılı ve arı kaybına daha dayanıklı olup ol
 
 <a id="sonuclar"></a>
 
-## 📊 Sonuçlar bir bakışta
+## <img src="docs/gorsel/simge/sonuc.svg" width="28" align="top" alt=""> Sonuçlar bir bakışta
 
-| | Hipotez | Sonuç | Kısaca |
-|:-:|---|:-:|---|
-| 🌼 | **H1:** Gıda bitkileri daha çok arı türüyle bağlantılı | 🟡 **Zayıf destek** | Ham veride medyan **5'e 3**. Ama farkın büyük kısmı gıda bitkilerinin daha sık gözlenmesinden geliyor; aynı kayıt sayısında yalnızca **~%9** fazlalık kalıyor. |
-| 🛡️ | **H2:** Gıda bitkileri arı kaybına daha dayanıklı | 🔴 **Desteklenmiyor** | Aynı sayıda arı ortağı olan bitkiler karşılaştırıldığında **anlamlı fark yok** (katsayı −0,003, p = 0,85). |
+| Hipotez | Sonuç | Kısaca |
+|---|:-:|---|
+| <img src="docs/gorsel/simge/h1.svg" width="20" align="top" alt=""> **H1:** Gıda bitkileri daha çok arı türüyle bağlantılı | <img src="docs/gorsel/simge/kismen.svg" width="20" align="top" alt=""> **Zayıf destek** | Ham veride medyan **5'e 3**. Ama farkın büyük kısmı gıda bitkilerinin daha sık gözlenmesinden geliyor; aynı kayıt sayısında yalnızca **~%9** fazlalık kalıyor. |
+| <img src="docs/gorsel/simge/h2.svg" width="20" align="top" alt=""> **H2:** Gıda bitkileri arı kaybına daha dayanıklı | <img src="docs/gorsel/simge/hayir.svg" width="20" align="top" alt=""> **Desteklenmiyor** | Aynı sayıda arı ortağı olan bitkiler karşılaştırıldığında **anlamlı fark yok** (katsayı −0,003, p = 0,85). |
 
 > [!IMPORTANT]
 > **Ana bulgu:** Gıda bitkileri arı ağında ilk bakışta "daha bağlantılı" ve "daha dayanıklı"
@@ -44,25 +46,25 @@ daha çok arı türüyle bağlantılı ve arı kaybına daha dayanıklı olup ol
 > ekili bitkiler daha sık ve daha çok kaynakta gözlemleniyor, gözlem arttıkça da daha çok arı türü
 > kaydediliyor.
 
-### 🔢 Ana ağ
+### <img src="docs/gorsel/simge/ag.svg" width="28" align="top" alt=""> Ana ağ
 
 <table>
 <tr>
-<td align="center">📄<br><b>230.231</b><br><sub>kayıt</sub></td>
-<td align="center">🔗<br><b>51.937</b><br><sub>arı–bitki bağlantısı</sub></td>
-<td align="center">🐝<br><b>3.538</b><br><sub>arı türü</sub></td>
-<td align="center">🌿<br><b>7.757</b><br><sub>bitki türü</sub></td>
+<td align="center"><img src="docs/gorsel/simge/rapor.svg" width="36" align="top" alt=""><br><b>230.231</b><br><sub>kayıt</sub></td>
+<td align="center"><img src="docs/gorsel/simge/ag.svg" width="36" align="top" alt=""><br><b>51.937</b><br><sub>arı–bitki bağlantısı</sub></td>
+<td align="center"><img src="docs/gorsel/simge/ari.svg" width="36" align="top" alt=""><br><b>3.538</b><br><sub>arı türü</sub></td>
+<td align="center"><img src="docs/gorsel/simge/bitki.svg" width="36" align="top" alt=""><br><b>7.757</b><br><sub>bitki türü</sub></td>
 </tr>
 <tr>
-<td align="center">🍎<br><b>401</b><br><sub>gıda bitkisi</sub></td>
-<td align="center">🌾<br><b>5.364</b><br><sub>diğer bitki</sub></td>
-<td align="center">❔<br><b>1.992</b><br><sub>belirsiz bitki</sub></td>
-<td align="center">🧪<br><b>8</b><br><sub>analiz varyantı</sub></td>
+<td align="center"><img src="docs/gorsel/simge/gida.svg" width="36" align="top" alt=""><br><b>401</b><br><sub>gıda bitkisi</sub></td>
+<td align="center"><img src="docs/gorsel/simge/diger.svg" width="36" align="top" alt=""><br><b>5.364</b><br><sub>diğer bitki</sub></td>
+<td align="center"><img src="docs/gorsel/simge/belirsiz.svg" width="36" align="top" alt=""><br><b>1.992</b><br><sub>belirsiz bitki</sub></td>
+<td align="center"><img src="docs/gorsel/simge/varyant.svg" width="36" align="top" alt=""><br><b>8</b><br><sub>analiz varyantı</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>🧹 Veri temizleme adımları</b> (981.982 → 230.231 kayıt)</summary>
+<summary><b><img src="docs/gorsel/simge/temizleme.svg" width="20" align="top" alt=""> Veri temizleme adımları</b> (981.982 → 230.231 kayıt)</summary>
 
 | Adım | Kalan kayıt |
 |---|--:|
@@ -79,17 +81,17 @@ Ayrıntılar: [Veri ve ana ağ raporu](docs/raporlar/01-veri-ve-ana-ag.md)
 
 ---
 
-## 🔬 Analiz akışı
+## <img src="docs/gorsel/simge/analiz.svg" width="28" align="top" alt=""> Analiz akışı
 
 ```mermaid
 flowchart LR
-    A[("🐝 GloBI<br/>981.982 kayıt")]:::veri --> B["🧹 Temizleme<br/>tür düzeyi, etkileşim tipi,<br/>kaynak ve kopya filtresi"]:::adim
-    G[("🌾 USDA GRIN<br/>gıda kullanımları")]:::veri --> C["🏷️ Sınıflandırma<br/>gıda / diğer / belirsiz"]:::adim
-    B --> D["🕸️ İki parçalı ağ<br/>arı × bitki"]:::adim
+    A[("GloBI<br/>981.982 kayıt")]:::veri --> B["Temizleme<br/>tür düzeyi, etkileşim tipi,<br/>kaynak ve kopya filtresi"]:::adim
+    G[("USDA GRIN<br/>gıda kullanımları")]:::veri --> C["Sınıflandırma<br/>gıda / diğer / belirsiz"]:::adim
+    B --> D["İki parçalı ağ<br/>arı × bitki"]:::adim
     C --> D
-    D --> H1["🌼 H1<br/>bağlantı sayısı"]:::hip
-    D --> S["💥 Arı kaybı<br/>simülasyonu"]:::adim
-    S --> H2["🛡️ H2<br/>dayanıklılık"]:::hip
+    D --> H1["H1<br/>bağlantı sayısı"]:::hip
+    D --> S["Arı kaybı<br/>simülasyonu"]:::adim
+    S --> H2["H2<br/>dayanıklılık"]:::hip
 
     classDef veri fill:#FFF3C4,stroke:#F2A900,color:#000
     classDef adim fill:#E8F1FB,stroke:#2E86C1,color:#000
@@ -100,7 +102,7 @@ flowchart LR
 
 <a id="h1"></a>
 
-## 🌼 H1: Gıda bitkileri daha çok arı türüyle bağlantılı mı?
+## <img src="docs/gorsel/simge/h1.svg" width="28" align="top" alt=""> H1: Gıda bitkileri daha çok arı türüyle bağlantılı mı?
 
 ![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](results/h1_baglanti/ana.png)
 
@@ -108,38 +110,38 @@ flowchart LR
 **Sağ:** Bağlantı sayısı, kayıt sayısıyla (gözlem yoğunluğu) birlikte güçlü biçimde artıyor;
 farkın asıl kaynağı bu.</sub>
 
-| Ölçüt (ana ağ) | 🍎 Gıda | 🌾 Diğer | Sonuç |
+| Ölçüt (ana ağ) | <img src="docs/gorsel/simge/gida.svg" width="20" align="top" alt=""> Gıda | <img src="docs/gorsel/simge/diger.svg" width="20" align="top" alt=""> Diğer | Sonuç |
 |---|:-:|:-:|---|
-| Medyan bağlantı (arı türü) | **5** | 3 | ✅ Ham fark açık (Mann-Whitney p = 1·10⁻⁸) |
-| Medyan kayıt sayısı | **7** | 4 | ⚠️ Gıda bitkileri ~2 kat daha sık gözlenmiş |
+| Medyan bağlantı (arı türü) | **5** | 3 | <img src="docs/gorsel/simge/evet.svg" width="20" align="top" alt="Evet"> Ham fark açık (Mann-Whitney p = 1·10⁻⁸) |
+| Medyan kayıt sayısı | **7** | 4 | <img src="docs/gorsel/simge/uyari.svg" width="20" align="top" alt="Dikkat"> Gıda bitkileri ~2 kat daha sık gözlenmiş |
 | Tek arı türüyle bağlantılı bitki | %27 | %33 | |
-| Seyreltilmiş bağlantı (her bitkiden 10 kayıt) | 6,47 | 6,25 | ❌ Anlamlı değil (p = 0,13) |
+| Seyreltilmiş bağlantı (her bitkiden 10 kayıt) | 6,47 | 6,25 | <img src="docs/gorsel/simge/hayir.svg" width="20" align="top" alt="Hayır"> Anlamlı değil (p = 0,13) |
 
 **Kontrollü testler** (aynı familya ve benzer kayıt sayısı):
 
 | Test | Sonuç | |
 |---|---|:-:|
-| Permütasyon | Ham farkın (0,39 log) yalnızca **altıda biri** kalıyor: 0,065 | 🟢 p < 0,001 |
-| NB regresyon | Aynı kayıt sayısında **%9** daha fazla arı türü: 1,09 [1,01–1,18] | 🟢 p = 0,02 |
-| NB + veri kaynağı sayısı | Fark kayboluyor: 1,01 | 🔴 p = 0,77 |
-| Eşleştirilmiş çiftler | +2,0 arı türü | 🟡 p = 0,050 |
-| Kuzey Amerika ve Avrupa | Hiçbir kontrollü testte fark yok | 🔴 |
+| Permütasyon | Ham farkın (0,39 log) yalnızca **altıda biri** kalıyor: 0,065 | <img src="docs/gorsel/simge/evet.svg" width="20" align="top" alt="Anlamlı"> p < 0,001 |
+| NB regresyon | Aynı kayıt sayısında **%9** daha fazla arı türü: 1,09 [1,01–1,18] | <img src="docs/gorsel/simge/evet.svg" width="20" align="top" alt="Anlamlı"> p = 0,02 |
+| NB + veri kaynağı sayısı | Fark kayboluyor: 1,01 | <img src="docs/gorsel/simge/hayir.svg" width="20" align="top" alt="Anlamsız"> p = 0,77 |
+| Eşleştirilmiş çiftler | +2,0 arı türü | <img src="docs/gorsel/simge/kismen.svg" width="20" align="top" alt="Sınırda"> p = 0,050 |
+| Kuzey Amerika ve Avrupa | Hiçbir kontrollü testte fark yok | <img src="docs/gorsel/simge/hayir.svg" width="20" align="top" alt="Anlamsız"> |
 
 > [!NOTE]
 > **Yargı:** Gıda bitkileri biraz daha fazla arı türüyle bağlantılı görünüyor, ama ham farkın
 > çoğu daha sık ve daha çok kaynakta gözlenmelerinden geliyor. Sonuç gıda tanımına da duyarlı:
 > GRIN'de kullanım kaydı olmayan bitkiler çıkarılınca regresyondaki fark anlamsızlaşıyor
 > (1,07, p = 0,12).
-> 📄 [Tam rapor](docs/raporlar/02-h1-baglanti.md)
+> <img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> [Tam rapor](docs/raporlar/02-h1-baglanti.md)
 
 ---
 
 <a id="h2"></a>
 
-## 🛡️ H2: Gıda bitkileri arı kaybına daha mı dayanıklı?
+## <img src="docs/gorsel/simge/h2.svg" width="28" align="top" alt=""> H2: Gıda bitkileri arı kaybına daha mı dayanıklı?
 
-Üç senaryo simüle edildi: 🎲 **rastgele** kayıp (1000 tekrar), 🌐 **önce genelci** arılar ve
-🎯 **önce uzman** arılar (100'er tekrar).
+Üç senaryo simüle edildi: <img src="docs/gorsel/simge/rastgele.svg" width="20" align="top" alt=""> **rastgele** kayıp (1000 tekrar), <img src="docs/gorsel/simge/genelci.svg" width="20" align="top" alt=""> **önce genelci** arılar ve
+<img src="docs/gorsel/simge/uzman.svg" width="20" align="top" alt=""> **önce uzman** arılar (100'er tekrar).
 
 ![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](results/h2_dayaniklilik/ana.png)
 
@@ -149,22 +151,22 @@ bağlantı oranı, bağlantılarının yarısından fazlasını kaybeden bitki. 
 **Dayanıklılık:** Bir bitkinin bütün arı bağlantılarını kaybettiği anda çıkarılmış arı türlerinin
 oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 
-| Senaryo | 🍎 Gıda | 🌾 Diğer | ❔ Belirsiz | Bağlantı sayısı kontrol edilince |
+| Senaryo | <img src="docs/gorsel/simge/gida.svg" width="20" align="top" alt=""> Gıda | <img src="docs/gorsel/simge/diger.svg" width="20" align="top" alt=""> Diğer | <img src="docs/gorsel/simge/belirsiz.svg" width="20" align="top" alt=""> Belirsiz | Bağlantı sayısı kontrol edilince |
 |---|:-:|:-:|:-:|---|
-| 🎲 Rastgele | **0,76** | 0,72 | 0,65 | Bilgi taşımıyor (≈ k/(k+1), yalnızca bağlantı sayısına bağlı) |
-| 🌐 Önce genelciler | **0,28** | 0,23 | 0,26 | 🔴 Fark yok: −0,003, p = 0,85 |
-| 🎯 Önce uzmanlar | **0,97** | 0,95 | 0,89 | 🔴 Hiçbir varyantta anlamlı değil |
+| <img src="docs/gorsel/simge/rastgele.svg" width="20" align="top" alt=""> Rastgele | **0,76** | 0,72 | 0,65 | Bilgi taşımıyor (≈ k/(k+1), yalnızca bağlantı sayısına bağlı) |
+| <img src="docs/gorsel/simge/genelci.svg" width="20" align="top" alt=""> Önce genelciler | **0,28** | 0,23 | 0,26 | <img src="docs/gorsel/simge/hayir.svg" width="20" align="top" alt="Anlamsız"> Fark yok: −0,003, p = 0,85 |
+| <img src="docs/gorsel/simge/uzman.svg" width="20" align="top" alt=""> Önce uzmanlar | **0,97** | 0,95 | 0,89 | <img src="docs/gorsel/simge/hayir.svg" width="20" align="top" alt="Anlamsız"> Hiçbir varyantta anlamlı değil |
 
 > [!NOTE]
 > **Yargı:** Gıda bitkileri bağlantısız kalmaya daha geç ulaşıyor, ama yalnızca daha çok arı
 > ortakları olduğu için. Aynı sayıda ortağı olan bitkiler arasında, Reji Chacko derlemesinin
 > çıkarıldığı varyantların **hiçbirinde** anlamlı fark yok. Eski ana ağdaki küçük avantaj (+0,025)
 > bu derlemeden kaynaklanıyordu.
-> 📄 [Tam rapor](docs/raporlar/03-h2-kirilganlik.md)
+> <img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> [Tam rapor](docs/raporlar/03-h2-kirilganlik.md)
 
 ---
 
-## 🕸️ Arılar ve bitkiler arasındaki ilişkiler
+## <img src="docs/gorsel/simge/ag.svg" width="28" align="top" alt=""> Arılar ve bitkiler arasındaki ilişkiler
 
 ![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/ari_turleri/ana.png)
 
@@ -190,54 +192,39 @@ gıda bitkileri. En çok ortak arı karahindiba ile elma arasında (121 tür).
 Çok gözlenen türlerin çizgisi doğal olarak kalın çıkar. **Oran grafikleri** bu etkiyi azaltır: daireler
 eşit, çizgi ortak bağlantıların toplam içindeki payı (Jaccard).
 
-| Ana ağ | Ortak sayısı | Oran |
-|---|:-:|:-:|
-| Arı türleri | [🕸️](results/ari_turleri/ana.png) | [⚖️](results/ari_turleri/ana_oran.png) |
-| Arı cinsleri | [🕸️](results/ari_cinsleri/ana.png) | [⚖️](results/ari_cinsleri/ana_oran.png) |
-| Bitki türleri | [🕸️](results/bitki_turleri/ana.png) | [⚖️](results/bitki_turleri/ana_oran.png) |
-| Bitki cinsleri | [🕸️](results/bitki_cinsleri/ana.png) | [⚖️](results/bitki_cinsleri/ana_oran.png) |
+Oran grafikleri: [Arı türleri](results/ari_turleri/ana_oran.png) ·
+[Arı cinsleri](results/ari_cinsleri/ana_oran.png) ·
+[Bitki türleri](results/bitki_turleri/ana_oran.png) ·
+[Bitki cinsleri](results/bitki_cinsleri/ana_oran.png)
 
-📄 [Tam rapor](docs/raporlar/08-tur-iliskileri.md) ·
-📊 [Arı türleri](results/ari_turleri/ana.csv) · [Arı cinsleri](results/ari_cinsleri/ana.csv) ·
+<img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> [Tam rapor](docs/raporlar/08-tur-iliskileri.md) ·
+<img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> [Arı türleri](results/ari_turleri/ana.csv) · [Arı cinsleri](results/ari_cinsleri/ana.csv) ·
 [Bitki türleri](results/bitki_turleri/ana.csv) · [Bitki cinsleri](results/bitki_cinsleri/ana.csv)
 
 ---
 
-## 🔍 Sağlamlık kontrolleri
+## <img src="docs/gorsel/simge/kontrol.svg" width="28" align="top" alt=""> Sağlamlık kontrolleri
 
-| | Kontrol | Ne bulundu? | Rapor |
-|:-:|---|---|:-:|
-| 🍯 | **Bal arısı** çıkarıldı | Gıda bitkilerinde bal arısının payı daha yüksek (%25'e %17), ama çıkarılınca fark *büyüyor* (Cliff's δ 0,17 → 0,21). Avantaj bal arısından gelmiyor. | [📄](docs/raporlar/04-bal-arisi.md) |
-| 📚 | **Reji Chacko ve ark. 2024** çıkarıldı | Bu derleme cins düzeyindeki kayıtlardan tür bağlantıları türetiyor; eski ağdaki bağlantıların **%53'ü** yalnızca ondan geliyordu. | [📄](docs/raporlar/01-veri-ve-ana-ag.md) |
-| 👯 | **Kopya kayıtlar** çıkarıldı | Kayıtların **%13'ü** (34.418) kesin kopyaydı. Çıkarılınca H1 oranı 1,11'den 1,09'a indi. | [📄](docs/raporlar/07-tekrarli-kayitlar.md) |
-| 🏷️ | **Gıda tanımı** 7 farklı biçimde denendi | H2 hiçbir tanımda desteklenmiyor. H1, yedi tanımın dördünde regresyonda anlamlılığını yitiriyor. | [📄](docs/raporlar/06-gida-tanimi.md) |
+| Kontrol | Ne bulundu? | Rapor |
+|---|---|:-:|
+| <img src="docs/gorsel/simge/bal.svg" width="20" align="top" alt=""> **Bal arısı** çıkarıldı | Gıda bitkilerinde bal arısının payı daha yüksek (%25'e %17), ama çıkarılınca fark *büyüyor* (Cliff's δ 0,17 → 0,21). Avantaj bal arısından gelmiyor. | [Rapor](docs/raporlar/04-bal-arisi.md) |
+| <img src="docs/gorsel/simge/belge.svg" width="20" align="top" alt=""> **Reji Chacko ve ark. 2024** çıkarıldı | Bu derleme cins düzeyindeki kayıtlardan tür bağlantıları türetiyor; eski ağdaki bağlantıların **%53'ü** yalnızca ondan geliyordu. | [Rapor](docs/raporlar/01-veri-ve-ana-ag.md) |
+| <img src="docs/gorsel/simge/kopya.svg" width="20" align="top" alt=""> **Kopya kayıtlar** çıkarıldı | Kayıtların **%13'ü** (34.418) kesin kopyaydı. Çıkarılınca H1 oranı 1,11'den 1,09'a indi. | [Rapor](docs/raporlar/07-tekrarli-kayitlar.md) |
+| <img src="docs/gorsel/simge/etiket.svg" width="20" align="top" alt=""> **Gıda tanımı** 7 farklı biçimde denendi | H2 hiçbir tanımda desteklenmiyor. H1, yedi tanımın dördünde regresyonda anlamlılığını yitiriyor. | [Rapor](docs/raporlar/06-gida-tanimi.md) |
 
-<details>
-<summary><b>🖼️ Diğer varyantların grafikleri</b></summary>
-
-| Varyant | Bağlantı | Simülasyon | Arı türleri | Arı cinsleri | Bitki türleri | Bitki cinsleri |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Bal arısı hariç | [📈](results/h1_baglanti/apis_haric.png) | [📉](results/h2_dayaniklilik/apis_haric.png) | [🕸️](results/ari_turleri/apis_haric.png) | [🕸️](results/ari_cinsleri/apis_haric.png) | [🕸️](results/bitki_turleri/apis_haric.png) | [🕸️](results/bitki_cinsleri/apis_haric.png) |
-| Geniş etkileşim | [📈](results/h1_baglanti/genis_etkilesim.png) | [📉](results/h2_dayaniklilik/genis_etkilesim.png) | [🕸️](results/ari_turleri/genis_etkilesim.png) | [🕸️](results/ari_cinsleri/genis_etkilesim.png) | [🕸️](results/bitki_turleri/genis_etkilesim.png) | [🕸️](results/bitki_cinsleri/genis_etkilesim.png) |
-| Geniş etkileşim, bal arısı hariç | [📈](results/h1_baglanti/genis_etkilesim_apis_haric.png) | [📉](results/h2_dayaniklilik/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_turleri/genis_etkilesim_apis_haric.png) | [🕸️](results/ari_cinsleri/genis_etkilesim_apis_haric.png) | [🕸️](results/bitki_turleri/genis_etkilesim_apis_haric.png) | [🕸️](results/bitki_cinsleri/genis_etkilesim_apis_haric.png) |
-| En az 5 kayıt | [📈](results/h1_baglanti/en_az_5_kayit.png) | [📉](results/h2_dayaniklilik/en_az_5_kayit.png) | [🕸️](results/ari_turleri/en_az_5_kayit.png) | [🕸️](results/ari_cinsleri/en_az_5_kayit.png) | [🕸️](results/bitki_turleri/en_az_5_kayit.png) | [🕸️](results/bitki_cinsleri/en_az_5_kayit.png) |
-| Reji Chacko dahil | [📈](results/h1_baglanti/reji_chacko_dahil.png) | [📉](results/h2_dayaniklilik/reji_chacko_dahil.png) | [🕸️](results/ari_turleri/reji_chacko_dahil.png) | [🕸️](results/ari_cinsleri/reji_chacko_dahil.png) | [🕸️](results/bitki_turleri/reji_chacko_dahil.png) | [🕸️](results/bitki_cinsleri/reji_chacko_dahil.png) |
-| Kuzey Amerika (ek) | [📈](results/h1_baglanti/kuzey_amerika.png) | [📉](results/h2_dayaniklilik/kuzey_amerika.png) | [🕸️](results/ari_turleri/kuzey_amerika.png) | [🕸️](results/ari_cinsleri/kuzey_amerika.png) | [🕸️](results/bitki_turleri/kuzey_amerika.png) | [🕸️](results/bitki_cinsleri/kuzey_amerika.png) |
-| Avrupa (ek) | [📈](results/h1_baglanti/avrupa.png) | [📉](results/h2_dayaniklilik/avrupa.png) | [🕸️](results/ari_turleri/avrupa.png) | [🕸️](results/ari_cinsleri/avrupa.png) | [🕸️](results/bitki_turleri/avrupa.png) | [🕸️](results/bitki_cinsleri/avrupa.png) |
-
-</details>
+<img src="docs/gorsel/simge/grafik.svg" width="20" align="top" alt=""> Sekiz varyantın bütün grafikleri: **[`results.md`](results.md)**
 
 > [!WARNING]
 > **Sınırlılıklar:** Bir arının bitkiyi ziyaret etmesi onu tozlaştırdığı anlamına gelmez. Veride
 > sinek, kelebek gibi diğer tozlayıcılar yok. Simülasyonlar öngörü değil, senaryodur. Gıda
 > sınıflandırması GRIN'in kapsamına bağlı.
-> 📄 [Tüm sınırlılıklar](docs/raporlar/05-sinirliliklar.md)
+> <img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> [Tüm sınırlılıklar](docs/raporlar/05-sinirliliklar.md)
 
 ---
 
 <a id="kurulum"></a>
 
-## 🚀 Kurulum
+## <img src="docs/gorsel/simge/kurulum.svg" width="28" align="top" alt=""> Kurulum
 
 ```bash
 python3 -m venv .venv
@@ -245,7 +232,7 @@ source .venv/bin/activate
 pip install -e ".[dev]"
 ```
 
-## ▶️ Kullanım
+## <img src="docs/gorsel/simge/kullanim.svg" width="28" align="top" alt=""> Kullanım
 
 ```bash
 python -m beelianalyse.data.download  # ham veriyi indir ve doğrula
@@ -257,29 +244,29 @@ python -m beelianalyse.pipeline       # tüm analiz -> results/
 > Son komut `results/` altındaki tabloların üzerine yazar. Denemeler için ayrı klasör ve hızlı
 > ayarlar: [Yeniden üretme](docs/gelistirme/yeniden-uretme.md).
 
-## 🧪 Testler
+## <img src="docs/gorsel/simge/varyant.svg" width="28" align="top" alt=""> Testler
 
 ```bash
 pytest
 ruff check src tests
 ```
 
-## 📁 Klasörler
+## <img src="docs/gorsel/simge/klasor.svg" width="28" align="top" alt=""> Klasörler
 
 | Yol | İçerik |
 |---|---|
-| 📦 `src/beelianalyse/` | Kod ([yapısı](docs/gelistirme/kod-yapisi.md)) |
-| 🧪 `tests/` | Testler, kodla aynı klasör düzeninde |
-| 🗃️ `data/` | Veri açıklaması ve işlenmiş gıda sınıflandırması |
-| 📊 `results/` | Üretilen tablolar ve grafikler ([açıklaması](docs/gelistirme/ciktilar.md)) |
-| 📚 `docs/` | Raporlar, yöntem ve geliştirme belgeleri |
-| 🗺️ [`PLAN.md`](PLAN.md) · 📓 [`DEVLOG.md`](DEVLOG.md) | Yapılacaklar · yapılanlar |
+| <img src="docs/gorsel/simge/kod.svg" width="20" align="top" alt=""> `src/beelianalyse/` | Kod ([yapısı](docs/gelistirme/kod-yapisi.md)) |
+| <img src="docs/gorsel/simge/varyant.svg" width="20" align="top" alt=""> `tests/` | Testler, kodla aynı klasör düzeninde |
+| <img src="docs/gorsel/simge/veri.svg" width="20" align="top" alt=""> `data/` | Veri açıklaması ve işlenmiş gıda sınıflandırması |
+| <img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> `results/` | Üretilen tablolar ve grafikler ([açıklaması](docs/gelistirme/ciktilar.md)) |
+| <img src="docs/gorsel/simge/belge.svg" width="20" align="top" alt=""> `docs/` | Raporlar, yöntem ve geliştirme belgeleri |
+| <img src="docs/gorsel/simge/plan.svg" width="20" align="top" alt=""> [`PLAN.md`](PLAN.md) · <img src="docs/gorsel/simge/gunluk.svg" width="20" align="top" alt=""> [`DEVLOG.md`](DEVLOG.md) | Yapılacaklar · yapılanlar |
 
 ---
 
 <div align="center">
 
-**📖 Veri kaynakları**
+**<img src="docs/gorsel/simge/belge.svg" width="20" align="top" alt=""> Veri kaynakları**
 
 Noori, S., Seltmann, K., Orr, M. (2026). *A curated and integrated dataset for exploring global
 bee-plant interactions.* Zenodo. [doi:10.5281/zenodo.18303036](https://doi.org/10.5281/zenodo.18303036) · CC BY 4.0
@@ -288,6 +275,6 @@ USDA, Agricultural Research Service, GRIN-Global Taxonomy · Ayrıntılar: [`dat
 <br>
 Kod [MIT lisansıyla](LICENSE) dağıtılır; veri setleri kendi lisanslarına tabidir.
 
-<sub>🐝 Arılar olmadan sofralarımız eksik kalır.</sub>
+<sub><img src="docs/gorsel/simge/ari.svg" width="20" align="top" alt=""> Arılar olmadan sofralarımız eksik kalır.</sub>
 
 </div>

@@ -1,4 +1,4 @@
-# Veri ve temizleme
+# <img src="../gorsel/simge/temizleme.svg" width="32" align="top" alt=""> Veri ve temizleme
 
 Kaynak ve dosya ayrıntıları: [`data/README.md`](../../data/README.md).
 

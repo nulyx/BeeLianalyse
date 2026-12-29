@@ -1,4 +1,4 @@
-# Gıda bitkilerinin arı etkileşim ağındaki bağlantı yedekliliği ve kırılganlığı: ilk analiz sonuçları
+# <img src="../../gorsel/simge/rapor.svg" width="32" align="top" alt=""> Gıda bitkilerinin arı etkileşim ağındaki bağlantı yedekliliği ve kırılganlığı: ilk analiz sonuçları
 
 > **Eski sürüm.** Bu rapor, gıda tanımı farklı olan (GRIN'de bulunmayan türler "diğer" sayılıyordu)
 > daha eski bir çalıştırmaya aittir ve ana ağı Reji Chacko derlemesini içerir; sayıları `results/` altındaki güncel tablolarla

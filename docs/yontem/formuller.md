@@ -1,4 +1,4 @@
-# Formüller
+# <img src="../gorsel/simge/analiz.svg" width="32" align="top" alt=""> Formüller
 
 Projenin dokuz ana formülü, **en önemliden en önemsize**. Önem, formülün H1 ve H2 kararındaki payına
 göre belirlendi. Her formülün altında ne anlattığı sade bir dille yazar.
@@ -28,6 +28,8 @@ k = \text{bitkide kaydı olan farklı arı türü sayısı}
 
 Bir bitkiye kaç çeşit arı geliyor? Aynı arı yüz kez görülse de bir sayılır. Projedeki hemen her
 hesap bu sayıyla başlar.
+
+![Bağlantı sayısının dağılımı ve kayıt sayısıyla ilişkisi](../../results/h1_baglanti/ana.png)
 
 <sub>Kod: `network/build.py`</sub>
 
@@ -76,6 +78,8 @@ Bundan iki şey daha çıkar:
   arısından 4'ü kalan bitkide 0,4'tür. Simülasyon grafiklerinin alt iki satırı bununla çizilir.
 - **Rastgele kayıpta** dayanıklılık yaklaşık $k/(k+1)$ olur: 1 arısı olan bitkide 0,50, 4 arısı olanda
   0,80. Bu yüzden rastgele senaryo H2 için ayrı bir kanıt sayılmaz, H1'i tekrarlar.
+
+![Üç arı kaybı senaryosu](../../results/h2_dayaniklilik/ana.png)
 
 <sub>Kod: `analysis/simulate.py`</sub>
 
@@ -149,6 +153,8 @@ tamamen aynı. $P_a$, $a$ arısının (tür ya da cins) bitkileridir. Üstteki s
 arı grafiklerindeki çizgi kalınlığıdır. Oran, çok bitkiye giden arıların herkesle ortak görünmesini
 büyük ölçüde dengeler. Bitki grafiklerinde aynı hesap ortak arı türleriyle yapılır.
 `_oran.png` grafiklerindeki çizgi kalınlığı bu orandır.
+
+![Arı türlerinin Jaccard oranları](../../results/ari_turleri/ana_oran.png)
 
 <sub>Kod: `analysis/overlap.py`</sub>
 

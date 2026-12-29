@@ -1,4 +1,4 @@
-# Gıda sınıflandırması
+# <img src="../gorsel/simge/etiket.svg" width="32" align="top" alt=""> Gıda sınıflandırması
 
 Bitkiler USDA GRIN-Global Taxonomy kullanım kayıtlarına göre üç sınıfa ayrılır
 (`data/foodplants.py`, `network/labels.py`).
@@ -8,6 +8,10 @@ Bitkiler USDA GRIN-Global Taxonomy kullanım kayıtlarına göre üç sınıfa a
 | Gıda | GRIN'de doğrudan gıda kullanımı var: meyve, sebze, tahıl, baklagil, yağ, kuruyemiş, tohum, nişasta, şeker |
 | Diğer | GRIN'de kayıtlı, hiçbir gıda kullanımı yok (5.364 bitkinin 2.800'ünde hiçbir kullanım kaydı yok) |
 | Belirsiz | GRIN'de bulunamadı ya da yalnızca baharat, tatlandırıcı, içecek veya zamk kullanımı var |
+
+Üç sınıfın bağlantı sayıları (sol panel; belirsizler en az bağlantılı grup):
+
+![Ana ağda üç sınıfın bağlantı sayısı dağılımı](../../results/h1_baglanti/ana.png)
 
 ## Karşılaştırma tanımları
 

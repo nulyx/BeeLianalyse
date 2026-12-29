@@ -1,4 +1,4 @@
-# PLAN
+# <img src="docs/gorsel/simge/plan.svg" width="32" align="top" alt=""> PLAN
 
 Yapılacak işler, önem sırasıyla. Biten iş buradan silinir ve [`DEVLOG.md`](DEVLOG.md)'ye yazılır.
 

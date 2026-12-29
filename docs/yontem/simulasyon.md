@@ -1,4 +1,4 @@
-# Arı kaybı simülasyonu
+# <img src="../gorsel/simge/rastgele.svg" width="32" align="top" alt=""> Arı kaybı simülasyonu
 
 Arı türleri belirli bir sırayla ağdan çıkarılır ve her %5'lik adımda bitkilerin kalan bağlantıları
 hesaplanır (`analysis/simulate.py`).
@@ -18,6 +18,10 @@ Son iki senaryoda tekrarlar yalnızca eşit bağlantılı arıların sırasını
 - **`connected`:** en az bir arı bağlantısı kalan bitkilerin oranı
 - **`retained`:** başlangıç bağlantılarından korunan oranın ortalaması
 - **`lost_half`:** bağlantılarının yarısından fazlasını kaybeden bitkilerin oranı
+
+Grafikte her sütun bir senaryo, her satır yukarıdaki sırayla bir ölçüttür:
+
+![Ana ağda üç senaryo ve üç ölçüt](../../results/h2_dayaniklilik/ana.png)
 
 ## Bitki ölçütleri
 

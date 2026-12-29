@@ -1,4 +1,4 @@
-# Çıktılar (`results/`)
+# <img src="../gorsel/simge/klasor.svg" width="32" align="top" alt=""> Çıktılar (`results/`)
 
 Her konu bir klasördür; o konunun tabloları ve grafikleri yan yana durur. Dosya adı varyantın adıdır
 (`ana.png`, `avrupa.csv`). Düzen `paths.py` içindeki `ResultPaths` sınıfında tanımlıdır.
@@ -16,6 +16,12 @@ results/
 ├── duyarlilik/        gıda tanımı ve tekrarlı kayıt duyarlılığı
 └── run_meta.json      çalıştırma ayarları
 ```
+
+Örnek grafikler (ana ağ); hepsi [`results.md`](../../results.md) içinde:
+
+| `h1_baglanti/` | `h2_dayaniklilik/` | `ari_turleri/` |
+|:-:|:-:|:-:|
+| ![Bağlantı](../../results/h1_baglanti/ana.png) | ![Simülasyon](../../results/h2_dayaniklilik/ana.png) | ![Arı türleri](../../results/ari_turleri/ana.png) |
 
 | Dosya | İçerik |
 |---|---|

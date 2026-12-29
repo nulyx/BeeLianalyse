@@ -1,13 +1,16 @@
-# Belgeler
+# <img src="gorsel/simge/belge.svg" width="32" align="top" alt=""> Belgeler
 
 | Klasör | İçerik |
 |---|---|
 | [`raporlar/`](raporlar/) | Analiz sonuçları, konu başına bir rapor |
 | [`yontem/`](yontem/) | Verinin nasıl işlendiği ve testlerin nasıl yapıldığı |
-| [`gorsel/`](gorsel/) | Logo |
+| [`gorsel/`](gorsel/README.md) | Logo ve belgelerde kullanılan semboller |
 | [`gelistirme/`](gelistirme/) | Kod yapısı, çıktı dosyaları, sonuçları yeniden üretme |
 
 ## Raporlar
+
+Hepsi tek belgede: [sonuç raporu, `sonuclar-v1` sürümü](https://github.com/nulyx/BeeLianalyse/releases/tag/sonuclar-v1). Yalnız grafikler:
+[`results.md`](../results.md).
 
 1. [Veri ve ana ağ](raporlar/01-veri-ve-ana-ag.md)
 2. [H1: bağlantı sayısı](raporlar/02-h1-baglanti.md)

@@ -1,4 +1,4 @@
-# Tür ve cins ilişkileri: arılar ve bitkiler
+# <img src="../gorsel/simge/ag.svg" width="32" align="top" alt=""> Tür ve cins ilişkileri: arılar ve bitkiler
 
 İki arı türünün ilişkisi, ikisinin de bağlandığı **ortak bitki türü sayısıyla** ölçülür. İki bitkinin
 ilişkisi ise **ortak arı türü sayısıyla** ölçülür. Bu bölüm

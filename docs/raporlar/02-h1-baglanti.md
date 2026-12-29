@@ -1,4 +1,4 @@
-# H1: Gıda bitkileri daha çok arı türüyle bağlantılı mı?
+# <img src="../gorsel/simge/h1.svg" width="32" align="top" alt=""> H1: Gıda bitkileri daha çok arı türüyle bağlantılı mı?
 
 Karşılaştırma gıda ve diğer bitkiler arasında yapıldı; belirsizler dışarıda bırakıldı.
 
@@ -13,6 +13,10 @@ Karşılaştırma gıda ve diğer bitkiler arasında yapıldı; belirsizler dı�
 
 *Seyreltme:* yalnızca en az 10 kaydı olan bitkilerden her birinden 10 kayıt çekilerek hesaplanan
 beklenen arı türü sayısı. Bu yüzden "Ana" ve "En az 5 kayıt" satırlarında aynı bitkiler kullanılıyor.
+![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](../../results/h1_baglanti/ana.png)
+
+Solda gıda eğrisi (turuncu) daha sağda: bağlantı sayıları daha yüksek. Sağda bağlantı sayısı kayıt
+sayısıyla birlikte artıyor.
 
 **Yorum:**
 - **Ham veride fark açık.** Gıda bitkilerinin medyan bağlantı sayısı 5, diğerlerinin 3.
@@ -56,7 +60,3 @@ beklenen arı türü sayısı. Bu yüzden "Ana" ve "En az 5 kayıt" satırların
 
   H1 için en savunulabilir yargı: **gıda bitkileri biraz daha fazla arı türüyle bağlantılı görünüyor,
   ama ham farkın çoğu daha sık ve daha çok kaynakta gözlenmelerinden kaynaklanıyor.**
-
-## Grafik
-
-![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](../../results/h1_baglanti/ana.png)

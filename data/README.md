@@ -1,4 +1,4 @@
-# Veri
+# <img src="../docs/gorsel/simge/veri.svg" width="32" align="top" alt=""> Veri
 
 **Kaynak:** Noori, S., Seltmann, K., Orr, M. (2026). *A curated and integrated dataset
 for exploring global bee-plant interactions.* Zenodo. https://doi.org/10.5281/zenodo.18303036

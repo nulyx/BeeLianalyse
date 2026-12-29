@@ -1,4 +1,4 @@
-# Tekrarlı kayıtlar
+# <img src="../gorsel/simge/kopya.svg" width="32" align="top" alt=""> Tekrarlı kayıtlar
 
 Kayıt sayısı, gözlem yoğunluğunun ölçüsü olarak H1 ve H2'nin kontrollü testlerine girer. Aynı
 gözlemin birden çok kez sayılması bu testleri etkileyebilir. Burada ana ağdaki kopyalar bulundu ve
@@ -24,6 +24,13 @@ gözlemin birden çok kez sayılması bu testleri etkileyebilir. Burada ana ağd
   yüzden ayırt edilemiyorlar. Çıkarılmaları yalnızca bir üst sınır olarak hesaplandı.
 - Hiçbir adım bağlantıları değiştirmiyor (51.937 bağlantı). Ağ ve simülasyonlar aynı kalıyor,
   yalnızca kayıt sayıları azalıyor.
+
+## Neden önemli?
+
+Kopyalar bir bitkiyi sağ paneldeki yatay eksende (kayıt sayısı) sağa kaydırır, ama yeni arı türü
+eklemediği için yukarı taşımaz. Grafik kopyalar çıkarıldıktan sonraki ana ağdır:
+
+![Ana ağda kayıt sayısı ile bağlantı sayısı](../../results/h1_baglanti/ana.png)
 
 ## Etkisi
 

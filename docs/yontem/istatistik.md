@@ -1,7 +1,11 @@
-# İstatistiksel testler
+# <img src="../gorsel/simge/oran.svg" width="32" align="top" alt=""> İstatistiksel testler
 
 Bir bitkinin gözlenen bağlantı sayısı, ne kadar gözlendiğine güçlü biçimde bağlıdır. Bu yüzden her
 karşılaştırma hem ham hem kontrollü verilir (`analysis/stats.py`, `analysis/hypotheses.py`).
+
+![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](../../results/h1_baglanti/ana.png)
+
+Sol panel ham karşılaştırmadır. Kontrollü testler sağ paneldeki ilişkiyi hesaba katar.
 
 | Test | Ne yapar? |
 |---|---|
