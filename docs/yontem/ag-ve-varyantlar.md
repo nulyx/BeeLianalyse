@@ -5,7 +5,7 @@ kaydı olan farklı arı türlerinin sayısıdır.
 
 Aşağıda bitkiler, ortak arı türlerine göre birbirine bağlanmış hâlde görünüyor (en çok kaydı olan 30 tür):
 
-![Ana ağda bitki türleri arasındaki ilişkiler](../../results/bitki_turleri/ana.png)
+![Ana ağda bitki türleri arasındaki ilişkiler](../sonuclar/bitki_turleri/ana.png)
 
 ## Varyantlar
 

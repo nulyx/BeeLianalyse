@@ -21,6 +21,9 @@ FOOD_KIND_CSV = AUDIT_DIR / "gida_urun_turu.csv"
 
 RESULTS_DIR = ROOT / "results"
 
+# Belgelerin kullandığı sonuçlar; results/ ile aynı düzende
+DOC_RESULTS_DIR = ROOT / "docs" / "sonuclar"
+
 
 class ResultPaths:
     """Çıktı klasörünün düzeni: her konu bir klasör, her varyant o klasörde bir dosya."""

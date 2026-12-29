@@ -4,6 +4,11 @@ Yapılan işler, en yenisi üstte. Yapılacaklar: [`PLAN.md`](PLAN.md).
 
 ## 29 Aralık 2026
 
+### `results/` depodan çıkarıldı
+- Belgelerin kullandığı grafikler ve küçük tablolar `docs/sonuclar/` altına taşındı; öbür çıktılar silindi.
+  Klasör 106 MB idi ve komutlarla birebir yeniden üretildiği temiz bir klonda doğrulandı.
+- `pipeline.update_docs`, `docs/sonuclar/` içindeki dosyaları yeni sonuçlarla günceller.
+
 ### Sonuç raporu hazırlandı, belgeler görselleştirildi
 - Bütün raporlar `sonuclar-v1` GitHub sürümü için tek belgede toplandı (yayınlanması `PLAN.md`'de). Depodaki `results.md` yalnızca grafikleri
   gösterir; README'deki varyant tablosu oraya taşındı.

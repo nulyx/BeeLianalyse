@@ -104,7 +104,7 @@ flowchart LR
 
 ## <img src="docs/gorsel/simge/h1.svg" width="28" align="top" alt=""> H1: Gıda bitkileri daha çok arı türüyle bağlantılı mı?
 
-![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](results/h1_baglanti/ana.png)
+![Ana ağda bağlantı sayısı dağılımı ve kayıt sayısıyla ilişkisi](docs/sonuclar/h1_baglanti/ana.png)
 
 <sub>**Sol:** Turuncu gıda eğrisi sağda, yani gıda bitkilerinin bağlantı sayısı daha yüksek.
 **Sağ:** Bağlantı sayısı, kayıt sayısıyla (gözlem yoğunluğu) birlikte güçlü biçimde artıyor;
@@ -143,7 +143,7 @@ farkın asıl kaynağı bu.</sub>
 Üç senaryo simüle edildi: <img src="docs/gorsel/simge/rastgele.svg" width="20" align="top" alt=""> **rastgele** kayıp (1000 tekrar), <img src="docs/gorsel/simge/genelci.svg" width="20" align="top" alt=""> **önce genelci** arılar ve
 <img src="docs/gorsel/simge/uzman.svg" width="20" align="top" alt=""> **önce uzman** arılar (100'er tekrar).
 
-![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](results/h2_dayaniklilik/ana.png)
+![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](docs/sonuclar/h2_dayaniklilik/ana.png)
 
 <sub>**Sütunlar:** kayıp senaryoları. **Satırlar:** en az bir bağlantısı kalan bitki, korunan
 bağlantı oranı, bağlantılarının yarısından fazlasını kaybeden bitki. Bantlar %95 aralık.</sub>
@@ -168,7 +168,7 @@ oranı (0–1, yüksek = daha dayanıklı). Ana ağ ortalamaları:
 
 ## <img src="docs/gorsel/simge/ag.svg" width="28" align="top" alt=""> Arılar ve bitkiler arasındaki ilişkiler
 
-![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](results/ari_turleri/ana.png)
+![Ana ağda en çok kaydı olan 30 arı türü ve ortak bitkileri](docs/sonuclar/ari_turleri/ana.png)
 
 <sub>Her daire bir arı türü. **Daire ne kadar büyükse** türün o kadar çok kaydı var; **çizgi ne kadar
 kalınsa** iki türün o kadar çok ortak bitkisi var. En çok kaydı olan 30 tür gösteriliyor.</sub>
@@ -178,28 +178,28 @@ En çok ortak bitki bal arısı ile *Bombus terrestris* arasında (709). Oranca 
 
 Bu 30 türün 23'ü *Bombus*. Bütün arı çeşitliliğini görmek için aynı grafik **cinsler** arasında:
 
-![Ana ağda en çok kaydı olan 30 arı cinsi ve ortak bitkileri](results/ari_cinsleri/ana.png)
+![Ana ağda en çok kaydı olan 30 arı cinsi ve ortak bitkileri](docs/sonuclar/ari_cinsleri/ana.png)
 
 <sub>Adın yanındaki tür sayısına dikkat: çok türü olan cinsler doğal olarak daha çok bitkiye bağlı.</sub>
 
 **Bitkiler** için de aynı grafik: çizgi kalınlığı iki bitkinin ortak arı türü sayısı, turuncu daireler
 gıda bitkileri. En çok ortak arı karahindiba ile elma arasında (121 tür).
 
-![Ana ağda en çok kaydı olan 30 bitki türü ve ortak arıları](results/bitki_turleri/ana.png)
+![Ana ağda en çok kaydı olan 30 bitki türü ve ortak arıları](docs/sonuclar/bitki_turleri/ana.png)
 
-![Ana ağda en çok kaydı olan 30 bitki cinsi ve ortak arıları](results/bitki_cinsleri/ana.png)
+![Ana ağda en çok kaydı olan 30 bitki cinsi ve ortak arıları](docs/sonuclar/bitki_cinsleri/ana.png)
 
 Çok gözlenen türlerin çizgisi doğal olarak kalın çıkar. **Oran grafikleri** bu etkiyi azaltır: daireler
 eşit, çizgi ortak bağlantıların toplam içindeki payı (Jaccard).
 
-Oran grafikleri: [Arı türleri](results/ari_turleri/ana_oran.png) ·
-[Arı cinsleri](results/ari_cinsleri/ana_oran.png) ·
-[Bitki türleri](results/bitki_turleri/ana_oran.png) ·
-[Bitki cinsleri](results/bitki_cinsleri/ana_oran.png)
+Oran grafikleri: [Arı türleri](docs/sonuclar/ari_turleri/ana_oran.png) ·
+[Arı cinsleri](docs/sonuclar/ari_cinsleri/ana_oran.png) ·
+[Bitki türleri](docs/sonuclar/bitki_turleri/ana_oran.png) ·
+[Bitki cinsleri](docs/sonuclar/bitki_cinsleri/ana_oran.png)
 
 <img src="docs/gorsel/simge/rapor.svg" width="20" align="top" alt=""> [Tam rapor](docs/raporlar/08-tur-iliskileri.md) ·
-<img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> [Arı türleri](results/ari_turleri/ana.csv) · [Arı cinsleri](results/ari_cinsleri/ana.csv) ·
-[Bitki türleri](results/bitki_turleri/ana.csv) · [Bitki cinsleri](results/bitki_cinsleri/ana.csv)
+<img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> [Arı türleri](docs/sonuclar/ari_turleri/ana.csv) · [Arı cinsleri](docs/sonuclar/ari_cinsleri/ana.csv) ·
+[Bitki türleri](docs/sonuclar/bitki_turleri/ana.csv) · [Bitki cinsleri](docs/sonuclar/bitki_cinsleri/ana.csv)
 
 ---
 
@@ -212,7 +212,7 @@ Oran grafikleri: [Arı türleri](results/ari_turleri/ana_oran.png) ·
 | <img src="docs/gorsel/simge/kopya.svg" width="20" align="top" alt=""> **Kopya kayıtlar** çıkarıldı | Kayıtların **%13'ü** (34.418) kesin kopyaydı. Çıkarılınca H1 oranı 1,11'den 1,09'a indi. | [Rapor](docs/raporlar/07-tekrarli-kayitlar.md) |
 | <img src="docs/gorsel/simge/etiket.svg" width="20" align="top" alt=""> **Gıda tanımı** 7 farklı biçimde denendi | H2 hiçbir tanımda desteklenmiyor. H1, yedi tanımın dördünde regresyonda anlamlılığını yitiriyor. | [Rapor](docs/raporlar/06-gida-tanimi.md) |
 
-<img src="docs/gorsel/simge/grafik.svg" width="20" align="top" alt=""> Sekiz varyantın bütün grafikleri: **[`results.md`](results.md)**
+<img src="docs/gorsel/simge/grafik.svg" width="20" align="top" alt=""> Bütün sonuç grafikleri: **[`results.md`](results.md)**
 
 > [!WARNING]
 > **Sınırlılıklar:** Bir arının bitkiyi ziyaret etmesi onu tozlaştırdığı anlamına gelmez. Veride
@@ -242,10 +242,13 @@ python -m beelianalyse.pipeline       # ana analiz -> results/
 # duyarlılık tabloları -> results/duyarlilik/ (ana komuttan sonra)
 python -m beelianalyse.pipeline.label_sensitivity
 python -m beelianalyse.pipeline.duplicate_sensitivity
+
+# belgelerdeki grafikleri yenile (isteğe bağlı)
+python -m beelianalyse.pipeline.update_docs
 ```
 
 > [!TIP]
-> Son üç komut `results/` altındaki tabloların üzerine yazar. Denemeler için ayrı klasör ve hızlı
+> `results/` git'e eklenmez, bu komutlarla oluşur; yeniden çalıştırınca üzerine yazılır. Denemeler için ayrı klasör ve hızlı
 > ayarlar: [Yeniden üretme](docs/gelistirme/yeniden-uretme.md).
 
 ## <img src="docs/gorsel/simge/varyant.svg" width="28" align="top" alt=""> Testler
@@ -262,7 +265,7 @@ ruff check src tests
 | <img src="docs/gorsel/simge/kod.svg" width="20" align="top" alt=""> `src/beelianalyse/` | Kod ([yapısı](docs/gelistirme/kod-yapisi.md)) |
 | <img src="docs/gorsel/simge/varyant.svg" width="20" align="top" alt=""> `tests/` | Testler, kodla aynı klasör düzeninde |
 | <img src="docs/gorsel/simge/veri.svg" width="20" align="top" alt=""> `data/` | Veri açıklaması ve işlenmiş gıda sınıflandırması |
-| <img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> `results/` | Üretilen tablolar ve grafikler ([açıklaması](docs/gelistirme/ciktilar.md)) |
+| <img src="docs/gorsel/simge/sonuc.svg" width="20" align="top" alt=""> `results/` | Komutlarla üretilen tablolar ve grafikler; depoda yoktur ([açıklaması](docs/gelistirme/ciktilar.md)) |
 | <img src="docs/gorsel/simge/belge.svg" width="20" align="top" alt=""> `docs/` | Raporlar, yöntem ve geliştirme belgeleri |
 | <img src="docs/gorsel/simge/plan.svg" width="20" align="top" alt=""> [`PLAN.md`](PLAN.md) · <img src="docs/gorsel/simge/gunluk.svg" width="20" align="top" alt=""> [`DEVLOG.md`](DEVLOG.md) | Yapılacaklar · yapılanlar |
 

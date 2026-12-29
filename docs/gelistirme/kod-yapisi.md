@@ -28,7 +28,8 @@ src/beelianalyse/
     ├── networks.py       tür ve cins ağlarını yazar
     ├── repeat_tests.py   testleri farklı bitki tablolarıyla yineleyen ortak kod
     ├── label_sensitivity.py      gıda tanımı duyarlılığı
-    └── duplicate_sensitivity.py  tekrarlı kayıt duyarlılığı
+    ├── duplicate_sensitivity.py  tekrarlı kayıt duyarlılığı
+    └── update_docs.py            docs/sonuclar/ dosyalarını yeniler
 ```
 
 `tests/` aynı klasörleri izler; ortak örnek veriler `tests/helpers.py` içindedir.

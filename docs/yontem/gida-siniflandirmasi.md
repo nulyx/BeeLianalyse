@@ -11,7 +11,7 @@ Bitkiler USDA GRIN-Global Taxonomy kullanım kayıtlarına göre üç sınıfa a
 
 Üç sınıfın bağlantı sayıları (sol panel; belirsizler en az bağlantılı grup):
 
-![Ana ağda üç sınıfın bağlantı sayısı dağılımı](../../results/h1_baglanti/ana.png)
+![Ana ağda üç sınıfın bağlantı sayısı dağılımı](../sonuclar/h1_baglanti/ana.png)
 
 ## Karşılaştırma tanımları
 

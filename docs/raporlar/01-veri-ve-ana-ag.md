@@ -1,10 +1,10 @@
 # <img src="../gorsel/simge/veri.svg" width="32" align="top" alt=""> Veri ve ana ağ
 
-> **Durum notu.** `results/` 25 Aralık 2026'da tam bir çalıştırmayla üretildi: 8 varyantın hepsi,
-> 1000 rastgele tekrar, 2000 permütasyon (`run_meta.json`). O gün **ana analiz iki kez değişti:**
+> **Durum notu.** Sonuçlar 25 Aralık 2026'da tam bir çalıştırmayla üretildi: 8 varyantın hepsi,
+> 1000 rastgele tekrar, 2000 permütasyon ([`run_meta.json`](../sonuclar/run_meta.json)). O gün **ana analiz iki kez değişti:**
 > önce Reji Chacko ve ark. 2024 derlemesi, sonra [kopya kayıtlar](07-tekrarli-kayitlar.md) çıkarıldı. Önceki ana ağ `reji_chacko_dahil`
 > varyantı olarak duruyor. [İlk analiz raporu](arsiv/ilk-analiz.md) daha eski bir çalıştırmaya ait;
-> güncel sayılar bu klasördeki numaralı raporlarda ve `results/` altında.
+> güncel sayılar bu klasördeki numaralı raporlarda ve `docs/sonuclar/` altında.
 >
 > Permütasyon p değerleri en küçük 1/2001 ≈ 0,0005 olabilir; tabloda "<0,001" olarak verildi.
 > Çok sayıda test yapıldığından (8 varyant × 2 gıda tanımı × birden çok test) tek tek p < 0,05
@@ -37,7 +37,7 @@ bağlantıların yaklaşık %30'u ampirik olarak belgeli. Veri de bunu gösteriy
 
 - **Ağdaki ağırlığı:** Dahil edildiğinde 109.582 bağlantının 57.645'i (%53) yalnızca bu kaynaktan geliyor.
 - **Cins düzeyinde dolgu:** Bu kaynakta en az 5 türü olan bir cinse bağlı arılar, %60 oranında
-  cinsin bütün türlerine bağlı. iNaturalist'te bu oran %0,1 ([`veri/kaynak_cins_dolulugu.csv`](../../results/veri/kaynak_cins_dolulugu.csv)).
+  cinsin bütün türlerine bağlı. iNaturalist'te bu oran %0,1 ([`veri/kaynak_cins_dolulugu.csv`](../sonuclar/veri/kaynak_cins_dolulugu.csv)).
 - **Örnek:** *Osmia mustelina* bu kaynakta 957 bitkiye, diğer kaynaklarda toplam 3 bitkiye bağlı.
 
 Etkisi arı türleri grafiğinde de görülüyor. Derleme dahilken *Osmia mustelina* en çok kaydı olan 30 tür
@@ -45,7 +45,7 @@ arasına giriyor ve birçok türe kalın çizgiyle bağlanıyor; ana ağda liste
 
 | Reji Chacko dahil | Ana ağ |
 |:-:|:-:|
-| ![Reji Chacko dahil](../../results/ari_turleri/reji_chacko_dahil.png) | ![Ana ağ](../../results/ari_turleri/ana.png) |
+| ![Reji Chacko dahil](../sonuclar/ari_turleri/reji_chacko_dahil.png) | ![Ana ağ](../sonuclar/ari_turleri/ana.png) |
 
 GloBI kayıtlarında türetilmiş ve belgeli bağlantılar ayırt edilemediği için kaynak bütünüyle
 çıkarıldı; bu, gerçekten gözlenmiş bir kısım bağlantının da kaybı demek.

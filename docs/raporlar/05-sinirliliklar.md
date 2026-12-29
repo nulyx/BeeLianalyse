@@ -8,7 +8,7 @@
   bu yüzden ham karşılaştırmalar tek başına yanıltıcı. Aşağıda sağ panel: kayıt sayısı arttıkça
   bağlantı sayısı da artıyor.
 
-  ![Ana ağda kayıt sayısı ile bağlantı sayısı](../../results/h1_baglanti/ana.png)
+  ![Ana ağda kayıt sayısı ile bağlantı sayısı](../sonuclar/h1_baglanti/ana.png)
 
 - **Simülasyonlar öngörü değil.** Gerçekte hangi türlerin kaybolacağını değil, bu ağ üzerinde farklı
   kayıp senaryolarının sonuçlarını gösterir.

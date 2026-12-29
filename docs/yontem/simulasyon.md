@@ -21,7 +21,7 @@ Son iki senaryoda tekrarlar yalnızca eşit bağlantılı arıların sırasını
 
 Grafikte her sütun bir senaryo, her satır yukarıdaki sırayla bir ölçüttür:
 
-![Ana ağda üç senaryo ve üç ölçüt](../../results/h2_dayaniklilik/ana.png)
+![Ana ağda üç senaryo ve üç ölçüt](../sonuclar/h2_dayaniklilik/ana.png)
 
 ## Bitki ölçütleri
 

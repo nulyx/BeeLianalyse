@@ -4,7 +4,7 @@
 ilişkisi ise **ortak arı türü sayısıyla** ölçülür. Bu bölüm
 betimleyicidir; H1 ve H2 testlerine girmez.
 
-![Ana ağda arı türleri arasındaki ilişkiler](../../results/ari_turleri/ana.png)
+![Ana ağda arı türleri arasındaki ilişkiler](../sonuclar/ari_turleri/ana.png)
 
 ## Nasıl okunur?
 
@@ -43,11 +43,11 @@ cinsleri öne çıkarıyor. Jaccard oranı etkiyi **tamamen kaldırmaz**:
   *B. pascuorum* – *B. lapidarius* (0,51).
 - *Trigona corvina* neredeyse yalnız: hiçbir türle 13'ten fazla ortak bitkisi yok.
 
-![Ana ağda arı türlerinin benzerliği](../../results/ari_turleri/ana_oran.png)
+![Ana ağda arı türlerinin benzerliği](../sonuclar/ari_turleri/ana_oran.png)
 
 ## Arı cinsleri arasında
 
-![Ana ağda arı cinsleri arasındaki ilişkiler](../../results/ari_cinsleri/ana.png)
+![Ana ağda arı cinsleri arasındaki ilişkiler](../sonuclar/ari_cinsleri/ana.png)
 
 Tür grafiğindeki 30 türün 23'ü *Bombus* olduğu için öbür arılar orada az görünür. Cins grafiği bütün
 türleri cinslerinde toplar; bir bitki, cinsin kaç türüyle bağlantılı olursa olsun bir kez sayılır.
@@ -57,11 +57,11 @@ türleri cinslerinde toplar; bir bitki, cinsin kaç türüyle bağlantılı olur
 - Onları oranca *Lasioglossum* – *Halictus* (0,35) ve *Andrena* – *Lasioglossum* (0,33) izliyor.
 - *Bombus* 106.561 kayıtla ağın en çok gözlenen cinsi; ikinci sıradaki *Apis* 30.701 kayıtta.
 
-![Ana ağda arı cinslerinin benzerliği](../../results/ari_cinsleri/ana_oran.png)
+![Ana ağda arı cinslerinin benzerliği](../sonuclar/ari_cinsleri/ana_oran.png)
 
 ## Bitki türleri arasında
 
-![Ana ağda bitki türleri arasındaki ilişkiler](../../results/bitki_turleri/ana.png)
+![Ana ağda bitki türleri arasındaki ilişkiler](../sonuclar/bitki_turleri/ana.png)
 
 Renk bitkinin kullanımını gösterir: turuncu gıda, gri diğer, mavi belirsiz.
 
@@ -71,11 +71,11 @@ Renk bitkinin kullanımını gösterir: turuncu gıda, gri diğer, mavi belirsiz
 - **Oranca en benzer çift** *Camassia quamash* – *C. leichtlinii* (Jaccard 0,54): aynı cinsten iki tür.
 - 30 bitkinin ortak arısı olmayan hiçbir çifti yok; ortadaki çiftin 23 ortak arı türü var.
 
-![Ana ağda bitki türlerinin benzerliği](../../results/bitki_turleri/ana_oran.png)
+![Ana ağda bitki türlerinin benzerliği](../sonuclar/bitki_turleri/ana_oran.png)
 
 ## Bitki cinsleri arasında
 
-![Ana ağda bitki cinsleri arasındaki ilişkiler](../../results/bitki_cinsleri/ana.png)
+![Ana ağda bitki cinsleri arasındaki ilişkiler](../sonuclar/bitki_cinsleri/ana.png)
 
 Turuncu cinslerin ağda en az bir gıda türü var; cinsin öbür türleri gıda olmayabilir. 30 cinsin 13'ü böyle.
 
@@ -83,7 +83,7 @@ Turuncu cinslerin ağda en az bir gıda türü var; cinsin öbür türleri gıda
   *Centaurea* – *Cirsium* (130) arasında.
 - **Oranca en benzer çift** *Symphyotrichum* – *Rudbeckia* (Jaccard 0,42).
 
-![Ana ağda bitki cinslerinin benzerliği](../../results/bitki_cinsleri/ana_oran.png)
+![Ana ağda bitki cinslerinin benzerliği](../sonuclar/bitki_cinsleri/ana_oran.png)
 
 ## Dikkat
 
@@ -95,7 +95,7 @@ Turuncu cinslerin ağda en az bir gıda türü var; cinsin öbür türleri gıda
 - Farklı kıtalarda yaşayan türler de aynı bitkiyi paylaşabilir; ortak bitki, türlerin aynı yerde
   birlikte bulunduğunu ya da rekabet ettiğini göstermez.
 
-Tablolar: [`ari_turleri/ana.csv`](../../results/ari_turleri/ana.csv),
-[`ari_cinsleri/ana.csv`](../../results/ari_cinsleri/ana.csv),
-[`bitki_turleri/ana.csv`](../../results/bitki_turleri/ana.csv),
-[`bitki_cinsleri/ana.csv`](../../results/bitki_cinsleri/ana.csv)
+Tablolar: [`ari_turleri/ana.csv`](../sonuclar/ari_turleri/ana.csv),
+[`ari_cinsleri/ana.csv`](../sonuclar/ari_cinsleri/ana.csv),
+[`bitki_turleri/ana.csv`](../sonuclar/bitki_turleri/ana.csv),
+[`bitki_cinsleri/ana.csv`](../sonuclar/bitki_cinsleri/ana.csv)

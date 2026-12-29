@@ -19,7 +19,7 @@ oranıdır (0–1; yüksek = daha dayanıklı). Ana ağ için ortalamalar:
 | Rastgele | %76 / %76 | %50 / %50 |
 | Önce genelci arılar | %13 / %15 | %6 / %6 |
 | Önce uzman arılar | %97 / %98 | %94 / %94 |
-![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](../../results/h2_dayaniklilik/ana.png)
+![Ana ağda üç arı kaybı senaryosu ve üç ölçüt](../sonuclar/h2_dayaniklilik/ana.png)
 
 Sütunlar kayıp senaryoları, satırlar ölçütlerdir; gölgeler tekrarların %95'ini kapsar. Üst satırda gıda
 bitkileri (turuncu) biraz yukarıda; orta satırda gıda ve diğer eğrileri neredeyse üst üste.
@@ -38,7 +38,7 @@ bitkileri (turuncu) biraz yukarıda; orta satırda gıda ve diğer eğrileri ner
 - **Belirsiz grup** (çoğu az gözlenmiş, GRIN'de olmayan türler) rastgele ve uzman-önce senaryolarında
   en kırılgan grup. Genelci-önce senaryosunda ise bağlantılarını en iyi koruyan grup.
 
-**Bağlantı ve kayıt sayısı kontrollü model** ([`h2_kirilganlik.csv`](../../results/h2_dayaniklilik/h2_kirilganlik.csv), `ayni_baglanti_coef`):
+**Bağlantı ve kayıt sayısı kontrollü model** ([`h2_kirilganlik.csv`](../sonuclar/h2_dayaniklilik/h2_kirilganlik.csv), `ayni_baglanti_coef`):
 ölçüt ~ gıda + log(bağlantı) + log(kayıt), familyaya göre kümelenmiş standart hata. Katsayı,
 aynı sayıda arı ortağı ve kaydı olan bir gıda bitkisinin diğer bitkiden farkıdır (0–1 ölçeğinde).
 "Önce genelciler" senaryosu:

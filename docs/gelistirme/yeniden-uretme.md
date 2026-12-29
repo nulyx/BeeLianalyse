@@ -10,7 +10,13 @@ python -m beelianalyse.pipeline       # tüm analiz -> results/ (4 çekirdekte ~
 # duyarlılık analizleri; ana komuttan sonra çalıştırılır
 python -m beelianalyse.pipeline.label_sensitivity
 python -m beelianalyse.pipeline.duplicate_sensitivity
+
+# belgelerdeki grafik ve tabloları results/ içindekilerle yeniler
+python -m beelianalyse.pipeline.update_docs
 ```
+
+`results/` git'e eklenmez. Son komut yalnızca `docs/sonuclar/` içinde zaten bulunan dosyaları günceller;
+yeni bir grafik göstermek için dosya önce oraya elle kopyalanır.
 
 Varyantlar ayrı süreçlerde çalışır; bellek yetmezse `--workers 1` verin.
 

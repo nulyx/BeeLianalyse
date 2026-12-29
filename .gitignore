@@ -226,6 +226,7 @@ __marimo__/
 data/raw/
 data/external/
 data/processed/*.parquet
+/results/
 
 # Archives
 *.tar.gz

@@ -13,7 +13,7 @@ Bal arısı çıkınca gıda eğrisi (turuncu) ile diğer bitkilerin eğrisi (gr
 
 | Ana ağ | Bal arısı hariç |
 |:-:|:-:|
-| ![Ana ağ](../../results/h1_baglanti/ana.png) | ![Bal arısı hariç](../../results/h1_baglanti/apis_haric.png) |
+| ![Ana ağ](../sonuclar/h1_baglanti/ana.png) | ![Bal arısı hariç](../sonuclar/h1_baglanti/apis_haric.png) |
 
 ## Arı kaybı
 
@@ -21,4 +21,4 @@ Bal arısı çıkınca gıda eğrisi (turuncu) ile diğer bitkilerin eğrisi (gr
 
 | Ana ağ | Bal arısı hariç |
 |:-:|:-:|
-| ![Ana ağ](../../results/h2_dayaniklilik/ana.png) | ![Bal arısı hariç](../../results/h2_dayaniklilik/apis_haric.png) |
+| ![Ana ağ](../sonuclar/h2_dayaniklilik/ana.png) | ![Bal arısı hariç](../sonuclar/h2_dayaniklilik/apis_haric.png) |

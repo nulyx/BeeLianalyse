@@ -30,12 +30,12 @@ gözlemin birden çok kez sayılması bu testleri etkileyebilir. Burada ana ağd
 Kopyalar bir bitkiyi sağ paneldeki yatay eksende (kayıt sayısı) sağa kaydırır, ama yeni arı türü
 eklemediği için yukarı taşımaz. Grafik kopyalar çıkarıldıktan sonraki ana ağdır:
 
-![Ana ağda kayıt sayısı ile bağlantı sayısı](../../results/h1_baglanti/ana.png)
+![Ana ağda kayıt sayısı ile bağlantı sayısı](../sonuclar/h1_baglanti/ana.png)
 
 ## Etkisi
 
-Adımlar üst üste uygulandı ([`tekrar_h1.csv`](../../results/duyarlilik/tekrar_h1.csv),
-[`tekrar_h2.csv`](../../results/duyarlilik/tekrar_h2.csv)).
+Adımlar üst üste uygulandı ([`tekrar_h1.csv`](../sonuclar/duyarlilik/tekrar_h1.csv),
+[`tekrar_h2.csv`](../sonuclar/duyarlilik/tekrar_h2.csv)).
 
 | H1 testi | Bütün kayıtlar | Kesin kopyalar çıkınca (ana analiz) | Özdeş satırlar da çıkınca |
 |---|---|---|---|

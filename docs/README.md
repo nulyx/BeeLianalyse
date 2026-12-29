@@ -4,6 +4,7 @@
 |---|---|
 | [`raporlar/`](raporlar/) | Analiz sonuçları, konu başına bir rapor |
 | [`yontem/`](yontem/) | Verinin nasıl işlendiği ve testlerin nasıl yapıldığı |
+| [`sonuclar/`](sonuclar/) | Belgelerde kullanılan grafikler ve küçük tablolar |
 | [`gorsel/`](gorsel/README.md) | Logo ve belgelerde kullanılan semboller |
 | [`gelistirme/`](gelistirme/) | Kod yapısı, çıktı dosyaları, sonuçları yeniden üretme |
 

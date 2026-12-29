@@ -29,14 +29,14 @@ kaydı olan bitkiler taranırken bulunan beş yanlış eklendi ([`gida_denetimi.
 Etiketler en çok kaydı olan 30 bitkinin grafiğinde renk olarak görünür. Böğürtlen (*Rubus fruticosus*)
 ve *Camassia leichtlinii* burada gri, yani "diğer"; yakın akrabası *Camassia quamash* ise turuncu, "gıda":
 
-![Ana ağda en çok kaydı olan bitkiler ve gıda sınıfları](../../results/bitki_turleri/ana.png)
+![Ana ağda en çok kaydı olan bitkiler ve gıda sınıfları](../sonuclar/bitki_turleri/ana.png)
 
 ## Sonuç değişiyor mu?
 
 Ana ağdaki testler yedi etiket tanımıyla yinelendi. Ağ ve simülasyon aynı kaldı, yalnızca etiketler
 değişti.
 
-**H1** ([`gida_h1.csv`](../../results/duyarlilik/gida_h1.csv))
+**H1** ([`gida_h1.csv`](../sonuclar/duyarlilik/gida_h1.csv))
 
 | Tanım | Gıda / diğer | Permütasyon farkı, p | NB oranı [%95 GA], p | + kaynak sayısı, p |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ değişti.
 | Yetiştirilen ürünler, kayıtsızlar dışarıda | 166 / 2.564 | 0,043, p = 0,10 | 1,09 [0,96–1,24], p = 0,19 | 1,02, p = 0,75 |
 | Yabani ve az kullanılanlar | 235 / 5.364 | 0,050, p = 0,04 | 1,08 [1,01–1,15], p = 0,03 | 1,01, p = 0,85 |
 
-**H2** ([`gida_h2.csv`](../../results/duyarlilik/gida_h2.csv)): bağlantı ve kayıt
+**H2** ([`gida_h2.csv`](../sonuclar/duyarlilik/gida_h2.csv)): bağlantı ve kayıt
 sayısı kontrol edildiğinde hiçbir tanımda gıda bitkileri lehine kayda değer bir dayanıklılık farkı yok. "Önce
 genelci arılar" senaryosunda katsayılar −0,015 ile +0,029 arasında, en küçük p değeri 0,15. Rastgele
 senaryoda bazı katsayılar anlamlı, ama yok denecek kadar küçük ve yönleri tutarsız: dayanıklılıkta

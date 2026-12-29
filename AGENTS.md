@@ -23,7 +23,8 @@ olmadığını sınamak.
 |---|---|
 | `src/beelianalyse/` | Kod: `data`, `network`, `analysis`, `reporting`, `pipeline` |
 | `tests/` | Testler, kodla aynı klasör düzeninde |
-| `results/` | Pipeline'ın ürettiği tablo ve grafikler; elle düzenlenmez |
+| `results/` | Pipeline'ın ürettiği bütün çıktılar; git'e eklenmez |
+| `docs/sonuclar/` | Belgelerin kullandığı grafik ve tablolar; `pipeline.update_docs` yeniler, elle düzenlenmez |
 | `results.md` | Yalnızca grafikler; metinli sonuç raporu GitHub sürümündedir (`sonuclar-v1`) |
 | `docs/` | `raporlar`, `yontem`, `gelistirme` |
 | `PLAN.md` | Yapılacaklar |
@@ -54,7 +55,7 @@ python -m beelianalyse.pipeline --n-rand 10 --n-perm 20 --variants ana --out /tm
 - Bütün `.md` dosyaları ve raporlar Türkçe yazılır.
 - Kod İngilizce olabilir.
 - `.md` dosyalarında emoji kullanılmaz; yerine `docs/gorsel/simge/` sembolleri kullanılır.
-- Raporlarda anlatım `results/` içindeki ilgili grafikle desteklenir.
+- Raporlarda anlatım `docs/sonuclar/` içindeki ilgili grafikle desteklenir.
 
 ## Plan ve günlük
 
@@ -67,7 +68,7 @@ python -m beelianalyse.pipeline --n-rand 10 --n-perm 20 --variants ana --out /tm
 - Commit mesajı neyin neden değiştiğini açıkça anlatır; her commit tek bir mantıksal değişikliktir.
 - Commit'ten önce `git status` ile yalnızca istenen dosyaların eklendiği denetlenir.
 - Gizli bilgiler (`.env`, kimlik bilgileri, token) ve `.gitignore`'daki dosyalar commit edilmez.
-- Ham veya indirilen veri (`data/raw/`, `data/external/`, `*.parquet`) ve 100 MB'ı aşan dosyalar
+- Ham veya indirilen veri (`data/raw/`, `data/external/`, `*.parquet`), `results/` ve 100 MB'ı aşan dosyalar
   commit edilmez; GitHub reddeder. Ham veri `data-v1` GitHub sürümündedir (`data/README.md`).
 - Force-push yapılmaz, gönderilmiş geçmiş yeniden yazılmaz.
 - Push başarısız olursa (ör. uzakta yeni commit varsa) zorlanmaz; durulur ve hata bildirilir.
